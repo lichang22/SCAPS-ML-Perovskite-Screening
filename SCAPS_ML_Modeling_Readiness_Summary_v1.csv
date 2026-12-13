@@ -1,5 +1,0 @@
-Scope,Rows,Columns,Raw24_Feature_Count,Target_Count,Missing_Values,Exact_Duplicate_Rows,Raw24_Duplicate_Rows,Raw24_Duplicate_Groups,Ready_for_Split
-A3BX,3101,28,24,4,0,0,0,0,YES
-A3BX3,3340,28,24,4,0,0,5,2,YES
-ABX3,3591,28,24,4,0,0,0,0,YES
-Total,10012,28,24,4,0,0,2,1,YES
