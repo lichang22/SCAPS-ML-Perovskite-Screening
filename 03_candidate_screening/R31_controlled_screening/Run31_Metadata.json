@@ -1,0 +1,72 @@
+{
+  "candidate_hashes": {
+    "Run30_Top20_PCE": "fc4a9954cb39c9c1305765eaffa29d34a8af50aa2d7f9f898b6bd42b9540c649",
+    "Run30_Top20_Diverse": "c1f291a9a8f8fbcc7f7c8b0f4de04fc901d3e438c3f4747386baea78aec2a932",
+    "Run30_ML_Union_For_Crosscheck": "95388e1164337831a348862a832994ac235368f5fa0940c0c7a0a0a6cfa6cd55",
+    "Run30_Random20": "6941aa60373fa868023e9ea71c377fe55bf6fb544462ff54a3c4e07b618028ff",
+    "Run30_Rule20": "18969e644ae9d13d4417597ab0ac61e830cc098662ca89b98708fb87342bf6e9",
+    "Run30_SQ_Reference": "a1cf43a7cc357db6337337eb7381f956b55cb9e83b992fae0852fb25a5df7591"
+  },
+  "models": {
+    "Voc": {
+      "path": "/home/cxli/yunxing88/Run22_Run02_Strict_Full_outputs/Combined/LightGBM/Voc/best_model.joblib",
+      "sha256": "14326b43162a74131ad2b9b539db654a08b0e551bbb75598f732edc45f23d586",
+      "algorithm": "LightGBM"
+    },
+    "Jsc": {
+      "path": "/home/cxli/yunxing88/Run22_Run02_Strict_Full_outputs/Combined/XGBoost/Jsc/best_model.joblib",
+      "sha256": "56224ec0d0d5752e6b5ee79bef64debdf6eb15c6ffe3dbf5d0f76dc5ab232d4e",
+      "algorithm": "XGBoost"
+    },
+    "FF": {
+      "path": "/home/cxli/yunxing88/Run22_Run02_Strict_Full_outputs/Combined/LightGBM/FF/best_model.joblib",
+      "sha256": "efb403c3331c263dfb819807a227a36568adbe68ff01c5ea06411ee6b64e2da4",
+      "algorithm": "LightGBM"
+    },
+    "PCE": {
+      "path": "/home/cxli/yunxing88/Run22_Run02_Strict_Full_outputs/Combined/LightGBM/PCE/best_model.joblib",
+      "sha256": "6fb7ac51aee3ae6f071cf2fcd4531c42e6ff312c03c1caa769f5a46a99f74ad3",
+      "algorithm": "LightGBM"
+    }
+  },
+  "features": [
+    "Abs_Thickness_nm",
+    "Abs_Eg_eV",
+    "Abs_Chi_eV",
+    "Abs_Eps_r",
+    "Abs_mu_n",
+    "Abs_mu_p",
+    "Abs_log10_NA",
+    "Abs_log10_Nt",
+    "ETL_Thickness_nm",
+    "ETL_Eg_eV",
+    "ETL_Chi_eV",
+    "ETL_Eps_r",
+    "ETL_mu_n",
+    "ETL_mu_p",
+    "ETL_log10_ND",
+    "ETL_log10_Nt",
+    "HTL_Thickness_nm",
+    "HTL_Eg_eV",
+    "HTL_Chi_eV",
+    "HTL_Eps_r",
+    "HTL_mu_n",
+    "HTL_mu_p",
+    "HTL_log10_NA",
+    "HTL_log10_Nt"
+  ],
+  "rank_rule": [
+    "CrossModel_PCE_Floor desc",
+    "Abs_Delta_PCE_Run24_vs_Run22 asc",
+    "PCE_Pred_Std asc",
+    "Abs_Delta_PCE_Direct_vs_Implied asc",
+    "Candidate_ID asc"
+  ],
+  "filter_scope": "Run24 ensemble (Run30); Run22 flags diagnostic only, no re-filtering",
+  "controls": "fixed Run30 lists, no re-ranking",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "pandas": "2.3.2",
+  "numpy": "2.2.6",
+  "joblib": "1.6.0",
+  "limitations": "No SCAPS simulation; no model retraining; shared training data."
+}

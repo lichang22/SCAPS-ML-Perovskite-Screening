@@ -1,0 +1,10 @@
+# Recorded Run28 server versions; Python 3.10.12
+# Partial environment record, NOT a fully validated lock file.
+numpy==2.2.6
+pandas==2.3.2
+scikit-learn==1.7.2
+joblib==1.6.0
+catboost==1.2.10
+xgboost==3.0.5
+lightgbm==3.3.5
+# Add verified scipy, matplotlib, shap and other dependencies from server metadata.

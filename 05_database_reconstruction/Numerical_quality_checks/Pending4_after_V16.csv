@@ -1,0 +1,5 @@
+﻿Master_Row_ID,Abs_Family,Abs_Material_ID,Original_PCE,Pair_status,P0_PCE,P1_PCE,Delta_PCE_pp,Pair_physical_screen_pass,P0_abs_PCE_error_pp,P0_Voc,P1_Voc,P0_PCE_above_SQ,P1_PCE_above_SQ,P0_Voc_ge_Eg,P1_Voc_ge_Eg,V16_pair_status,Disposition
+M00092,A3BX,K3BrO,33.23,Pending_J0_review,,,,,,,,,,,,P0_no_J0_bracket; P1_pass,Exclude from paired modeling; retain original and raw runs
+M02096,A3BX,K3OI,3.42,Pending_empty_retry,,,,,,,,,,,,Both_empty_output,Exclude from paired modeling; retain original and raw runs
+M03642,A3BX3,Ba3NCl3,24.09,Pending_empty_retry,,,,,,,,,,,,Both_empty_output,Exclude from paired modeling; retain original and raw runs
+M09407,ABX3,CaZrS3,5.86,Pending_J0_review,,,,,,,,,,,,P0_and_P1_no_J0_bracket,Exclude from paired modeling; retain original and raw runs

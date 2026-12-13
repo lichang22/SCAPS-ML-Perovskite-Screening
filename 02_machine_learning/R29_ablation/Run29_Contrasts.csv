@@ -1,0 +1,13 @@
+Contrast,Value
+"Features effect (random unweighted, 27 minus 24)",0.00012359225683777897
+"Split effect (unweighted, random minus absorber)",0.22420740390849558
+"Weight effect (absorber, weighted minus unweighted)",0.01352105317222596
+Controlled total drop (random Raw24 unweighted minus absorber 27 weighted),0.21056275847943184
+Split share of controlled total drop (percent; path-specific),106.4800848581192
+Weight effect Random,-0.0009805639758019291
+Weight effect Absorber-grouped,0.01352105317222596
+Weight effect ETL/HTL-grouped,0.016351897169694762
+Split drop Random to Absorber-grouped LightGBM_unweighted,0.22420740390849558
+Split drop Random to Absorber-grouped LightGBM_weighted,0.2097057867604677
+Split drop Random to ETL/HTL-grouped LightGBM_unweighted,0.2782120273709303
+Split drop Random to ETL/HTL-grouped LightGBM_weighted,0.2608795662254336

@@ -1,0 +1,58 @@
+{
+  "features": [
+    "Abs_Thickness_nm",
+    "Abs_Eg_eV",
+    "Abs_Chi_eV",
+    "Abs_Eps_r",
+    "Abs_mu_n",
+    "Abs_mu_p",
+    "Abs_log10_NA",
+    "Abs_log10_Nt",
+    "ETL_Thickness_nm",
+    "ETL_Eg_eV",
+    "ETL_Chi_eV",
+    "ETL_Eps_r",
+    "ETL_mu_n",
+    "ETL_mu_p",
+    "ETL_log10_ND",
+    "ETL_log10_Nt",
+    "HTL_Thickness_nm",
+    "HTL_Eg_eV",
+    "HTL_Chi_eV",
+    "HTL_Eps_r",
+    "HTL_mu_n",
+    "HTL_mu_p",
+    "HTL_log10_NA",
+    "HTL_log10_Nt",
+    "Abs_Family_A3BX",
+    "Abs_Family_A3BX3",
+    "Abs_Family_ABX3"
+  ],
+  "grouped_inner": "GroupKFold(3)",
+  "master_sha256": "a516f42eb605d4cf3aa95c8ec6500e2cb5c1a7ad5ef7c432ec8bf29d9dc2b7b4",
+  "mode": "audit",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "random_inner": "KFold(3,shuffle=True,random_state=42+fold)",
+  "random_outer": "KFold(5,shuffle=True,random_state=42)",
+  "reference_doi": "10.1016/j.solener.2016.02.015",
+  "reuse": {
+    "Absorber-grouped": "validated Run24 OOF /home/cxli/yunxing88/Run24_Strict_UnseenMaterial_Paper_Final_outputs",
+    "ETL/HTL-grouped": "embedded validated Run28 full PCE OOF"
+  },
+  "reuse_prediction_hashes": {
+    "Absorber-grouped": "e48d4303ae5a3f19042a7d54e801666a2a4aae0a6ebeec3f39c65b1b1efad1fc",
+    "ETL/HTL-grouped": "106bb541f621f9c935e2ff1163df071cecaffdb70bcd410ad07ed885a447121a"
+  },
+  "script_sha256": "e82ae193a371ebcd0db5cab60a8be75832e8531d736a74090344e1203c6ae4e1",
+  "search_n_iter": 30,
+  "search_seed": "3242+fold",
+  "sq_baseline": "Ruhle Table 1 linear interpolation plus train-fit intercept and log10(Nt) slope; no clipping",
+  "versions": {
+    "joblib": "1.6.0",
+    "lightgbm": "3.3.5",
+    "numpy": "2.2.6",
+    "pandas": "2.3.2",
+    "sklearn": "1.7.2"
+  },
+  "weight_policy": "outer train absorber weights sliced during inner CV; unweighted scores"
+}

@@ -1,0 +1,14 @@
+﻿Role,Material,ParamSet,Donor_pilot,Source,Nc_cm3,Nv_cm3
+Abs,Ca3AsBr3,1,S08T320_M05108_C01_P0,A3BX3/Ca3AsBr3（investigating  of novel）.material,6.01e+18,1.76e+19
+Abs,Ca3NCl3,1,S08T320_M04224_C02_P0,A3BX3/Ca3NCl3(achieving 34%).material,4.3e+18,7.44e+18
+Abs,Cs3SBr,1,S08T320_M01002_C01_P0,A3BX/Cs3SBr3(First-principle investigation of novel Cs3SBr anti-perovskite).material,9.89e+18,4.73e+19
+Abs,K3ClO,1,S08T320_M01077_C01_P0,A3BX/K3ClO.material,5.339e+18,1.441e+19
+Abs,K3OCl,1,S08T320_M02030_C01_P0,A3BX/K3OCl(First-principles design and strain engineering of K3BA).material,9.52e+18,6.97e+19
+Abs,K3SI,1,S08T320_M02633_C01_P0,A3BX/K3SI(First).material,2.21e+19,1.35e+20
+Abs,Na3SBr,1,S08T320_M00481_C01_P0,A3BX/Na3SBr.material,4.5e+18,1.05e+19
+Abs,Na3SeBr,1,S08T320_M00201_C01_P0,"A3BX/Na3SeBr(DFT-based investigation of thermal, dynamic, mechanical,).material",3.94e+18,1.025e+19
+Abs,Rb3ClO,1,S08T320_M01183_C01_P0,A3BX/Rb3ClO.material,5.331e+18,1.202e+19
+Abs,RbGeCl3,1,S08T320_M06553_C01_P0,ABX3/RbGeCl3.material,1.22e+19,1.99e+18
+ETL,SnS2,4,S08T320_M04690_C01_P0,电子传输层材料/SnS2(NewDoublePerovskiteSolarCellContainingBa3PCl3(A3BX3).material,2e+18,1.8e+18
+ETL,SnS2,5,S08T320_M04984_C02_P0,电子传输层材料/SnS2(ssrn--5182950).material,2.2e+18,1.8e+19
+HTL,PbS_TBAI,1,S08T320_M00134_C01_P0,空穴传输层材料/PbS-TBAI(d6nj00219).material,1e+19,1e+19

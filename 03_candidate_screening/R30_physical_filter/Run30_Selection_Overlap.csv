@@ -1,0 +1,11 @@
+Set_A,Set_B,Overlap_N
+Top100_PCE,Top20_PCE,20
+Top100_PCE,Top20_Diverse,18
+Top100_PCE,Random20,0
+Top100_PCE,Rule20,0
+Top20_PCE,Top20_Diverse,7
+Top20_PCE,Random20,0
+Top20_PCE,Rule20,0
+Top20_Diverse,Random20,0
+Top20_Diverse,Rule20,0
+Random20,Rule20,0

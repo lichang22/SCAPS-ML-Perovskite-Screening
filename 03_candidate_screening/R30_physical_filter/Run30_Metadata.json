@@ -1,0 +1,49 @@
+{
+  "mode": "full",
+  "n": 2000000,
+  "original_sanity_n": 1936926,
+  "reference": "Step05 Ruhle Table 1 linear interpolation, provisional 0.1 eV grid; front/rear emission reference as adopted previously",
+  "reference_doi": "10.1016/j.solener.2016.02.015",
+  "peak_anchor_sensitivity": [
+    1.34,
+    33.16
+  ],
+  "voltage_pass": "Voc_Pred_Mean < Abs_Eg_eV (V/eV numeric equality)",
+  "pce_pass": "PCE_Pred_Mean <= SQ(Eg) + 1e-9 pp",
+  "random_seed": 42,
+  "random_method": "MT19937 independent uniform keys, smallest 20 among passing candidates",
+  "rule_order": [
+    "Rule_Eg_distance",
+    "Abs_log10_Nt",
+    "Abs_Thickness_nm",
+    "Candidate_ID"
+  ],
+  "rule_ascending": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "ml_order": [
+    "PCE_Pred_Mean",
+    "PCE_Pred_Std",
+    "Abs_Delta_PCE_Direct_vs_Implied",
+    "Candidate_ID"
+  ],
+  "diverse_cap_per_absorber": 2,
+  "save_pool": false,
+  "input_files": [
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part01.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part02.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part03.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part04.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part05.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part06.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part07.csv",
+    "/home/cxli/yunxing88/Run26_Balanced_2M_ParamSet_Structure_Screening_outputs/All_Candidate_Predictions_Parts/All_Candidate_Predictions_Part08.csv"
+  ],
+  "script_sha256": "98de042000ae8568c20bcec03993d9a19b2d3505880b92dd246818915c3c805c",
+  "numpy": "2.2.6",
+  "pandas": "2.3.2",
+  "limitations": "Prediction-based screening only; not SCAPS validation; no Run22 prediction/cross-model consensus performed."
+}
