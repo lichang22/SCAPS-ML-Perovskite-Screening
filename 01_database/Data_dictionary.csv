@@ -1,0 +1,36 @@
+﻿Column,Role,Unit,Description
+Abs_Family,identifier,category,Absorber material family
+Abs_Material_ID,identifier,category,Abs: Material identifier
+Abs_ParamSet_ID,identifier,category,Abs: Material parameter-set identifier
+Abs_Thickness_nm,numerical descriptor,nm,Abs: Layer thickness
+Abs_Eg_eV,numerical descriptor,eV,Abs: Band gap
+Abs_Chi_eV,numerical descriptor,eV,Abs: Electron affinity
+Abs_Eps_r,numerical descriptor,dimensionless,Abs: Relative permittivity
+Abs_mu_n,numerical descriptor,cm^2 V^-1 s^-1,Abs: Electron mobility
+Abs_mu_p,numerical descriptor,cm^2 V^-1 s^-1,Abs: Hole mobility
+Abs_log10_NA,numerical descriptor,dimensionless,Abs: log10(acceptor concentration / 1 cm^-3)
+Abs_log10_Nt,numerical descriptor,dimensionless,Abs: log10(bulk defect density / 1 cm^-3)
+ETL_Material_ID,identifier,category,ETL: Material identifier
+ETL_ParamSet_ID,identifier,category,ETL: Material parameter-set identifier
+ETL_Thickness_nm,numerical descriptor,nm,ETL: Layer thickness
+ETL_Eg_eV,numerical descriptor,eV,ETL: Band gap
+ETL_Chi_eV,numerical descriptor,eV,ETL: Electron affinity
+ETL_Eps_r,numerical descriptor,dimensionless,ETL: Relative permittivity
+ETL_mu_n,numerical descriptor,cm^2 V^-1 s^-1,ETL: Electron mobility
+ETL_mu_p,numerical descriptor,cm^2 V^-1 s^-1,ETL: Hole mobility
+ETL_log10_ND,numerical descriptor,dimensionless,ETL: log10(donor concentration / 1 cm^-3)
+ETL_log10_Nt,numerical descriptor,dimensionless,ETL: log10(bulk defect density / 1 cm^-3)
+HTL_Material_ID,identifier,category,HTL: Material identifier
+HTL_ParamSet_ID,identifier,category,HTL: Material parameter-set identifier
+HTL_Thickness_nm,numerical descriptor,nm,HTL: Layer thickness
+HTL_Eg_eV,numerical descriptor,eV,HTL: Band gap
+HTL_Chi_eV,numerical descriptor,eV,HTL: Electron affinity
+HTL_Eps_r,numerical descriptor,dimensionless,HTL: Relative permittivity
+HTL_mu_n,numerical descriptor,cm^2 V^-1 s^-1,HTL: Electron mobility
+HTL_mu_p,numerical descriptor,cm^2 V^-1 s^-1,HTL: Hole mobility
+HTL_log10_NA,numerical descriptor,dimensionless,HTL: log10(acceptor concentration / 1 cm^-3)
+HTL_log10_Nt,numerical descriptor,dimensionless,HTL: log10(bulk defect density / 1 cm^-3)
+Voc,target,V,Open-circuit voltage
+Jsc,target,mA cm^-2,Short-circuit current density (reported magnitude)
+FF,target,%,Fill factor
+PCE,target,%,Power conversion efficiency
