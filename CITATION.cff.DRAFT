@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this software and its associated data record."
+title: "SCAPS-ML-screening: analysis and plotting code"
+version: "1.0.0"
+authors:
+  - given-names: "Changxiang"
+    family-names: "Li"
+  - given-names: "Zhongyu"
+    family-names: "Zhang"
+  - given-names: "Junlei"
+    family-names: "Han"
+  - given-names: "Fake"
+    family-names: "Lu"
+  - given-names: "Tong"
+    family-names: "Liu"
+  - given-names: "Shiwen"
+    family-names: "Li"
+  - given-names: "Zaixin"
+    family-names: "Xie"
+  - given-names: "Zhuoqi"
+    family-names: "Duan"
+  - given-names: "Yongmao"
+    family-names: "Hu"
+  - given-names: "Bao"
+    family-names: "Zhou"
+
+# Confirm software creator list and add actual release URL/DOI before renaming to CITATION.cff.

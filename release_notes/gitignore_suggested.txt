@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.joblib
+*.pkl
+*.log
+*.png
+*.svg
+*.pdf
+!figures/FigS1/FigS1_archived.pdf
+!figures/Fig8_SCI_Final/Fig8_original_with_panel_a.pdf

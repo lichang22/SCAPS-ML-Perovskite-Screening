@@ -1,0 +1,13 @@
+Target,Protocol,N_splits_or_folds,Mean_R2,Sample_SD_R2,Source
+Voc,Random split (10 repeats),10,0.9928,0.0026,"Manuscript, Interpolation versus generalization"
+Jsc,Random split (10 repeats),10,0.9931,0.0013,"Manuscript, Interpolation versus generalization"
+FF,Random split (10 repeats),10,0.9545,0.0064,"Manuscript, Interpolation versus generalization"
+PCE,Random split (10 repeats),10,0.9925,0.0017,"Manuscript, Interpolation versus generalization"
+Voc,Absorber-grouped (5 folds),5,0.6690,0.2024,SI Table S8
+Jsc,Absorber-grouped (5 folds),5,0.7358,0.0714,SI Table S8
+FF,Absorber-grouped (5 folds),5,0.5057,0.0849,SI Table S8
+PCE,Absorber-grouped (5 folds),5,0.7755,0.0208,SI Table S8
+Voc,ETL/HTL-grouped (5 folds),5,0.7212,0.0919,SI Table S9
+Jsc,ETL/HTL-grouped (5 folds),5,0.7184,0.1205,SI Table S9
+FF,ETL/HTL-grouped (5 folds),5,0.4540,0.2045,SI Table S9
+PCE,ETL/HTL-grouped (5 folds),5,0.7283,0.0736,SI Table S9
