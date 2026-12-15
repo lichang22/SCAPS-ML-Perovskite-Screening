@@ -47,3 +47,13 @@ See `release_notes/RELEASE_CHECKLIST.md`. The current repository is a private re
 ## Citation and reuse
 
 Cite the manuscript and versioned Zenodo data record once published. Authors must approve the creator list, rights and license before public release. No third-party paper PDFs, notebook photographs, SCAPS installer or model binaries are intentionally included. Review archived simulation files, nested archives, metadata paths and third-party material rights before publishing.
+
+## Data availability
+
+The supplementary datasets (Datasets S1–S7)
+supporting this study are archived in Zenodo.
+
+Reserved DOI: 10.5281/zenodo.25148012
+
+The DOI will become active upon publication
+of the Zenodo dataset.
