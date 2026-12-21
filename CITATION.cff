@@ -1,7 +1,11 @@
+
 cff-version: 1.2.0
-message: "Please cite this software and its associated data record."
+message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
 title: "SCAPS-ML-screening: analysis and plotting code"
-version: "1.0.0"
+type: software
+version: "1.1.0"
+license: MIT
+
 authors:
   - given-names: "Changxiang"
     family-names: "Li"
@@ -24,4 +28,27 @@ authors:
   - given-names: "Bao"
     family-names: "Zhou"
 
-# Confirm software creator list and add actual release URL/DOI before renaming to CITATION.cff.
+repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"
+
+abstract: "Research code supporting leakage-aware and physics-constrained machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. Version 1.1.0 extends the original workflow with bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, P2 back-validation of 40 devices, and paired P1-P2 statistical comparisons. The associated supplementary datasets S1-S8 are available from Zenodo."
+
+keywords:
+  - "SCAPS-1D"
+  - "Perovskite solar cells"
+  - "Antiperovskite solar cells"
+  - "Machine learning"
+  - "Leakage-aware validation"
+  - "Physics-constrained screening"
+  - "Radiative recombination"
+  - "Non-radiative recombination"
+  - "Bootstrap analysis"
+  - "Materials screening"
+
+references:
+  - type: dataset
+    title: "SCAPS-1D and machine-learning datasets for leakage-aware and physics-constrained screening of perovskite and antiperovskite solar cells"
+    version: "1.1.0"
+    doi: "10.5281/zenodo.25486464"
+    url: "https://doi.org/10.5281/zenodo.25486464"
+    year: 2026
+    scope: "Supporting datasets S1-S8, including additional validation and robustness analyses."
