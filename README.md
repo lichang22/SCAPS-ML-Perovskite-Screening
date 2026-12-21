@@ -136,6 +136,7 @@ The original v1.0.0 workflow and Datasets S1–S7 are retained for reproducibili
 The P2 non-radiative constraints are exploratory sensitivity settings rather than experimentally calibrated loss parameters. The additional simulations assess numerical robustness and do not establish the practical attainability of the predicted device efficiencies.
 
 ## Release checklist and reproducibility limitations
+The root-level `FILE_MANIFEST.tsv` is retained as a historical archive manifest and does not represent a complete checksum inventory of the current repository. Dataset S8 includes its own file-integrity manifest. See [Release v1.1.0 notes](release_notes/RELEASE_v1.1.0.md) for the additional validation workflow and archive scope.
 
 See [release_notes/RELEASE_CHECKLIST.md](release_notes/RELEASE_CHECKLIST.md) for the original release checks and [README_revision2.md](README_revision2.md) for the additional revision 2 workflow.
 
