@@ -3,7 +3,7 @@
 
 Code companion to *Leakage-aware and physics-constrained machine-learning screening of A3BX3-, A3BX- and ABX3-based solar cells from SCAPS-1D simulations*.
 
-Research code version v1.1.0 (release pending). Supporting datasets version 1.1.0 (Datasets S1–S8).
+Research code version v1.1.0. Supporting datasets version 1.1.0 (Datasets S1–S8). Supporting datasets version 1.1.0 (Datasets S1–S8).
 
 - **Zenodo dataset:** [10.5281/zenodo.25486464](https://doi.org/10.5281/zenodo.25486464)
 - **Code license:** MIT License
@@ -148,7 +148,7 @@ Some historical inputs, trained model binaries and prediction records are unavai
 
 - **Dataset version:** 1.1.0 (Datasets S1–S8)
 - **Zenodo DOI:** [10.5281/zenodo.25486464](https://doi.org/10.5281/zenodo.25486464)
-- **Code version:** v1.1.0 (release pending)
+- **Code version:** [v1.1.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.1.0)
 - **Code repository:** https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
