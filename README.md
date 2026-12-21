@@ -29,3 +29,23 @@ Release checklist
 See `release_notes/RELEASE_CHECKLIST.md`. The repository retains historical working archives alongside the released analysis code. A syntax check alone is not an end-to-end reproducibility test.
 Citation and reuse
 Cite the versioned Zenodo data record (https://doi.org/10.5281/zenodo.25148012) and the code release (https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.0.0) when using these materials. Cite the associated manuscript when bibliographic details are available. Reuse is subject to the applicable licenses and third-party rights. No third-party paper PDFs, notebook photographs, SCAPS installer or model binaries are intentionally included. Third-party materials remain subject to their respective rights.
+
+## Revision 2: Additional validation and robustness
+
+The revision 2 update extends the original v1.0.0 workflow with additional physical diagnostics, statistical uncertainty analysis, filtered matched-label learning, and non-radiative recombination sensitivity analysis.
+
+| Directory | Description |
+| --- | --- |
+| [Run42](Run42/) | Bootstrap confidence intervals and paired model-error comparisons |
+| [Run43](Run43/) | Physical diagnostics of 37 persistent voltage-flagged configurations |
+| [Run44](Run44/) | Matched-label learning after voltage-flag exclusion (1,405 configurations) |
+| [Run45](Run45/) | Three-level non-radiative recombination sensitivity analysis |
+| [Run46](Run46/) | P2 SCAPS-1D back-validation of 40 devices |
+| [Run47](Run47/) | Paired P1–P2 statistical comparisons and screening robustness analysis |
+| [Figure10](Figure10/) | Visualization of P1–P2 back-validation results |
+
+Detailed documentation of the additional analysis workflow is provided in [README_revision2.md](README_revision2.md).
+
+The corresponding supplementary records are organized in Dataset S8, including simulation definitions, available raw outputs, machine-learning results, statistical comparisons, and file-integrity information.
+
+The original v1.0.0 workflow and Datasets S1–S7 are retained for reproducibility. The revision 2 code is being prepared for release as v1.1.0.
