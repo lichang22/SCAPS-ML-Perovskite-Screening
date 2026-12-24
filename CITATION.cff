@@ -3,23 +3,23 @@ cff-version: 1.2.0
 message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
 title: "SCAPS-ML-screening: analysis and plotting code"
 type: software
-version: "1.1.0"
-date-released: "2026-12-21"
+version: "1.2.0"
+date-released: "2026-12-23"
 license: MIT
 
 authors:
   - given-names: "Changxiang"
     family-names: "Li"
-  - given-names: "Zhongyu"
-    family-names: "Zhang"
-  - given-names: "Junlei"
-    family-names: "Han"
   - given-names: "Fake"
     family-names: "Lu"
+  - given-names: "Junlei"
+    family-names: "Han"
+  - given-names: "Fuyang"
+    family-names: "Huang"
+  - given-names: "Zhongyu"
+    family-names: "Zhang"
   - given-names: "Tong"
     family-names: "Liu"
-  - given-names: "Shiwen"
-    family-names: "Li"
   - given-names: "Zaixin"
     family-names: "Xie"
   - given-names: "Zhuoqi"
@@ -31,7 +31,7 @@ authors:
 
 repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"
 
-abstract: "Research code supporting leakage-aware and physics-constrained machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. Version 1.1.0 extends the original workflow with bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, P2 back-validation of 40 devices, and paired P1-P2 statistical comparisons. The associated supplementary datasets S1-S8 are available from Zenodo."
+abstract: "Research code supporting leakage-aware and physics-constrained machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. Version 1.2.0 includes bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, P2 back-validation of 40 devices, and paired P1-P2 statistical comparisons. The associated supplementary datasets S1-S8 are available from Zenodo."
 
 keywords:
   - "SCAPS-1D"
@@ -48,8 +48,8 @@ keywords:
 references:
   - type: dataset
     title: "SCAPS-1D and machine-learning datasets for leakage-aware and physics-constrained screening of perovskite and antiperovskite solar cells"
-    version: "1.1.0"
-    doi: "10.5281/zenodo.25486464"
-    url: "https://doi.org/10.5281/zenodo.25486464"
+    version: "1.2.0"
+    doi: "10.5281/zenodo.25563119"
+    url: "https://doi.org/10.5281/zenodo.25563119"
     year: 2026
     scope: "Supporting datasets S1-S8, including additional validation and robustness analyses."
