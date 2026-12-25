@@ -3,8 +3,8 @@ cff-version: 1.2.0
 message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
 title: "SCAPS-ML-screening: analysis and plotting code"
 type: software
-version: "1.2.0"
-date-released: "2026-12-23"
+version: "1.3.0"
+date-released: "2026-12-25"
 license: MIT
 
 authors:
@@ -31,7 +31,9 @@ authors:
 
 repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"
 
-abstract: "Research code supporting leakage-aware and physics-constrained machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. Version 1.2.0 includes bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, P2 back-validation of 40 devices, and paired P1-P2 statistical comparisons. The associated supplementary datasets S1-S8 are available from Zenodo."
+url: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0"
+
+abstract: "Research code supporting leakage-aware and physics-constrained machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. This release retains the previous machine-learning workflows, bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, architecture audits, P2-L and P2-H back-validation, and screening-strategy comparisons. Version 1.3.0 additionally includes a setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap analyses, missing-result sensitivity analyses, an external literature-based CsSnI3 numerical benchmark under P0, P1 and P2-H settings, and the scripts and input data supporting Table S47. The external benchmark represents numerical reconstruction rather than experimental validation. The associated supplementary datasets S1-S9 are archived on Zenodo."
 
 keywords:
   - "SCAPS-1D"
@@ -44,12 +46,15 @@ keywords:
   - "Non-radiative recombination"
   - "Bootstrap analysis"
   - "Materials screening"
+  - "Setting-matched random control"
+  - "Numerical benchmarking"
+  - "Reproducibility"
 
 references:
   - type: dataset
     title: "SCAPS-1D and machine-learning datasets for leakage-aware and physics-constrained screening of perovskite and antiperovskite solar cells"
-    version: "1.2.0"
-    doi: "10.5281/zenodo.25563119"
-    url: "https://doi.org/10.5281/zenodo.25563119"
+    version: "1.3.0"
+    doi: "10.5281/zenodo.25628097"
+    url: "https://doi.org/10.5281/zenodo.25628097"
     year: 2026
-    scope: "Supporting datasets S1-S8, including additional validation and robustness analyses."
+    scope: "Supporting datasets S1-S9, including the original simulation database, literature numerical-evidence audit, matched physical reconstruction, machine-learning results, candidate screening, numerical back-validation, sensitivity analyses, setting-matched random-control validation, external numerical benchmarking, and Table S47 reproduction records."
