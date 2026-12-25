@@ -1,4 +1,3 @@
-
 cff-version: 1.2.0
 message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
 title: "SCAPS-ML-screening: analysis and plotting code"
@@ -53,6 +52,27 @@ keywords:
 references:
   - type: dataset
     title: "SCAPS-1D and machine-learning datasets for leakage-aware and physics-constrained screening of perovskite and antiperovskite solar cells"
+    authors:
+      - given-names: "Changxiang"
+        family-names: "Li"
+      - given-names: "Fake"
+        family-names: "Lu"
+      - given-names: "Junlei"
+        family-names: "Han"
+      - given-names: "Fuyang"
+        family-names: "Huang"
+      - given-names: "Zhongyu"
+        family-names: "Zhang"
+      - given-names: "Tong"
+        family-names: "Liu"
+      - given-names: "Zaixin"
+        family-names: "Xie"
+      - given-names: "Zhuoqi"
+        family-names: "Duan"
+      - given-names: "Yongmao"
+        family-names: "Hu"
+      - given-names: "Bao"
+        family-names: "Zhou"
     version: "1.3.0"
     doi: "10.5281/zenodo.25628097"
     url: "https://doi.org/10.5281/zenodo.25628097"
