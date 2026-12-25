@@ -3,9 +3,9 @@
 
 Code companion to *Leakage-aware and physics-constrained machine-learning screening of A3BX3-, A3BX- and ABX3-based solar cells from SCAPS-1D simulations*.
 
-Research code version v1.1.0. Supporting datasets version 1.1.0 (Datasets S1–S8). Supporting datasets version 1.1.0 (Datasets S1–S8).
+Research code version v1.3.0. Supporting datasets version 1.3.0 (Datasets S1–S9).
 
-- **Zenodo dataset:** [10.5281/zenodo.25486464](https://doi.org/10.5281/zenodo.25486464)
+- **Zenodo dataset:** [10.5281/zenodo.25628097](https://doi.org/10.5281/zenodo.25628097)
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
 
@@ -17,13 +17,19 @@ Seventy-six profiles have complete five-descriptor numerical agreement in the ac
 
 The revision 2 update additionally includes bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, three-level non-radiative recombination sensitivity analysis, P2 back-validation of 40 devices, and paired P1–P2 statistical comparisons.
 
+The revision 3 update extends the validation workflow through device-architecture audits, retrospective P2-H simulations, numerical consistency checks, device-level statistical comparisons and additional screening-strategy analyses.
+
+The revision 4 update introduces a setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap uncertainty estimates, missing-result sensitivity analyses, and an external literature-based CsSnI3 numerical benchmark under P0, P1 and P2-H settings.
+
 The original 1,442 matched configurations are retained for historical traceability. The reduced dataset of 1,405 configurations is used to reassess matched-label learning performance after voltage-flag exclusion. The original candidate-screening models are retained for the screening and back-validation comparisons.
 
-The complete two-million-candidate prediction pool, 180 trained model binaries and some historical raw simulation/prediction files are not included. All device performance values are computational simulation results rather than experimental measurements.
+The complete two-million-candidate prediction pool, 180 trained model binaries and some historical raw simulation/prediction files are not included. All device performance values generated in this study are computational simulation results rather than experimental measurements.
 
 ## Repository layout
 
-The original numbered directories (`01_database` through `07_figures`) are retained as historical working archives. Their original filenames and scripts are kept for traceability. Earlier provisional reconstruction records (including the 1,176-pair working stage) are not the final 1,442-pair dataset. Use the `analysis/` and `figures/` directories for the original final analysis code where available, and the Run42–Run47 directories for the additional revision 2 analyses. Do not mix legacy, original matched and filtered matched training labels.
+The original numbered directories (`01_database` through `07_figures`) are retained as historical working archives. Their original filenames and scripts are kept for traceability. Earlier provisional reconstruction records, including the 1,176-pair working stage, are not the final 1,442-pair dataset.
+
+Use the `analysis/` and `figures/` directories for the original final analysis code where available, the Run42–Run47 directories for revision 2 analyses, and the `Revision3/` and `Revision4/` directories for subsequent analyses. Do not mix legacy, original matched and filtered matched training labels.
 
 | Directory or file | Description |
 | --- | --- |
@@ -32,28 +38,32 @@ The original numbered directories (`01_database` through `07_figures`) are retai
 | [`release_notes/`](release_notes/) | Release checks and a suggested Git ignore configuration |
 | [`analysis/`](analysis/) | Archived research scripts under their Dataset S1–S7 paths |
 | [`figures/`](figures/) | Selected plotting scripts and required small plotting inputs |
-| [`Run42/`](Run42/)–[`Run47/`](Run47/) | Additional validation and robustness analyses |
+| [`Run42/`](Run42/)–[`Run47/`](Run47/) | Additional revision 2 validation and robustness analyses |
 | [`Figure10/`](Figure10/) | Visualization of paired P1–P2 back-validation results |
 | [`README_revision2.md`](README_revision2.md) | Additional revision 2 workflow documentation |
+| [`Revision3/`](Revision3/) | Architecture audits, P2-H sensitivity analysis and statistical comparisons |
+| [`Revision4/`](Revision4/) | Setting-matched random-control validation and external numerical benchmarking |
+| [`Revision4/recheck/`](Revision4/recheck/) | Table S47 analysis scripts, input data and reference output |
 | [`requirements-training.txt`](requirements-training.txt) | Recorded major training dependencies |
 | [`requirements-figures.txt`](requirements-figures.txt) | Plotting dependencies |
+| [`CITATION.cff`](CITATION.cff) | Software citation metadata |
 | [`LICENSE`](LICENSE) | MIT License for the authorized original research code |
 
-The original `data_index/Dataset_index.csv` describes Datasets S1–S7. Dataset S8 has separate documentation and file-integrity information within its corresponding ZIP archive.
+The original `data_index/Dataset_index.csv` describes Datasets S1–S7. Datasets S8 and S9 have separate documentation and file-integrity information within their corresponding ZIP archives.
 
 Internal Run identifiers are retained for traceability.
 
-Fig12 and Fig14 use the latest aligned versions. `Fig14_and_S17` is retained primarily for the SI heatmap; use the aligned Fig14 folder for the main text.
+The historical figure directories retain their original filenames. Fig12 and Fig14 in the original figure archive use the aligned versions. `Fig14_and_S17` is retained primarily for the SI heatmap; use the aligned Fig14 folder for the corresponding original main-text figure. Historical figure filenames do not necessarily correspond to the figure numbering in the latest manuscript revision.
 
 The suggested Git ignore configuration should be merged into an existing `.gitignore` only after review.
 
-The recorded training environment uses Python 3.10.12. SciPy is not pinned because its historical version is unconfirmed. The plotting requirements do not constitute a frozen environment.
+The recorded original training environment uses Python 3.10.12. SciPy is not pinned because its historical version is unconfirmed. The plotting requirements do not constitute a frozen environment.
 
 ## Supporting datasets
 
-The versioned data archive is publicly available from Zenodo:
+The versioned data archive is maintained on Zenodo.
 
-**Version 1.1.0:** https://doi.org/10.5281/zenodo.25486464
+**Version 1.3.0:** https://doi.org/10.5281/zenodo.25628097
 
 | Dataset | Description |
 | --- | --- |
@@ -64,26 +74,38 @@ The versioned data archive is publicly available from Zenodo:
 | S5 | Physics-constrained candidate-screening summaries and ranked selections |
 | S6 | Unified-condition SCAPS-1D back-validation and numerical verification |
 | S7 | Controlled parameter sensitivity and literature-evidence-filtered ablation |
-| S8 | Additional validation and robustness analyses conducted during revision 2 |
+| S8 | Additional validation and robustness analyses conducted during revisions 2 and 3 |
+| S9 | Setting-matched random-control validation, external numerical benchmarking and Table S47 reproduction records |
 
-The Zenodo archive contains the following files:
+The version 1.3.0 Zenodo archive contains the following files:
 
 - `Supplementary_Datasets_S1-S7.zip`
 - `Dataset_S8_Additional_Validation_and_Robustness.zip`
+- `Dataset_S8_Revision3_v1.2.0.zip`
+- `Dataset_S9_Revision4_v1.3.0.zip`
 - `DATA_DICTIONARY.txt`
 - `Dataset_index.csv`
 - `README_EN.txt`
 - `Validation_report.csv`
 
-The original standalone data dictionary, dataset index, README and validation report describe Datasets S1–S7. Documentation and file-integrity information for Dataset S8 are provided within the corresponding ZIP archive.
+The original standalone data dictionary, dataset index, README and validation report describe Datasets S1–S7. Documentation and file-integrity information for subsequent supplementary analyses are provided within their corresponding ZIP archives.
 
-The original dataset version 1.0.0 remains available at https://doi.org/10.5281/zenodo.25148012.
+The original datasets and previously released supplementary archives are retained without replacement.
+
+### Previous dataset versions
+
+| Version | DOI |
+| --- | --- |
+| 1.0.0 | https://doi.org/10.5281/zenodo.25148012 |
+| 1.1.0 | https://doi.org/10.5281/zenodo.25486464 |
+| 1.2.0 | https://doi.org/10.5281/zenodo.25563119 |
+| 1.3.0 | https://doi.org/10.5281/zenodo.25628097 |
 
 ## Reproduction
 
-Extract the separate `Supplementary_Datasets_S1-S7.zip` and `Dataset_S8_Additional_Validation_and_Robustness.zip` from the versioned Zenodo data record.
+Download the required supplementary archives from the corresponding versioned Zenodo data record and extract them into appropriate local directories.
 
-Run scripts from the repository root with explicit paths to the extracted datasets. Example commands below assume the extracted `Supplementary_Datasets_S1-S7` folder is in that root. Use new output directories, not the archived results.
+Run scripts from the repository root or the documented working directory with explicit paths to the extracted datasets. Use new output directories rather than overwriting the archived results.
 
 ### Original machine-learning workflow
 
@@ -135,25 +157,157 @@ The original v1.0.0 workflow and Datasets S1–S7 are retained for reproducibili
 
 The P2 non-radiative constraints are exploratory sensitivity settings rather than experimentally calibrated loss parameters. The additional simulations assess numerical robustness and do not establish the practical attainability of the predicted device efficiencies.
 
-## Release checklist and reproducibility limitations
-The root-level `FILE_MANIFEST.tsv` is retained as a historical archive manifest and does not represent a complete checksum inventory of the current repository. Dataset S8 includes its own file-integrity manifest. See [Release v1.1.0 notes](release_notes/RELEASE_v1.1.0.md) for the additional validation workflow and archive scope.
+## Revision 3: Architecture audit and P2-H sensitivity analysis
 
-See [release_notes/RELEASE_CHECKLIST.md](release_notes/RELEASE_CHECKLIST.md) for the original release checks and [README_revision2.md](README_revision2.md) for the additional revision 2 workflow.
+The revision 3 update extends Dataset S8 with additional architecture audits, retrospective physical reconstruction, P2-H sensitivity analysis, numerical consistency checks, and statistical comparisons of screening strategies.
+
+The supplementary archive is:
+
+`Dataset_S8_Revision3_v1.2.0.zip`
+
+The associated analysis code is retained in [Revision3/](Revision3/).
+
+The revision 3 analyses include:
+
+- Architecture-overlap and exclusion audits.
+- Additional SCAPS-1D simulations under P2-H settings.
+- Numerical and physical consistency checks.
+- Device-level and screening-strategy statistical comparisons.
+- Bootstrap uncertainty estimates and surrogate-model performance analyses.
+- Additional plotting and documentation records.
+
+The P2-L and P2-H settings represent prescribed sensitivity-testing conditions rather than material-specific experimentally calibrated parameterizations.
+
+The original revision 2 archive is retained alongside the revision 3 extension.
+
+## Revision 4: Setting-matched random-control validation and numerical benchmarking
+
+The revision 4 update adds Run54–Run61 and Dataset S9 to examine screening performance under matched absorber settings and to investigate sensitivity to different physical assumptions through an external numerical benchmark.
+
+### Analysis directories
+
+| Directory | Description |
+| --- | --- |
+| [Run54](Revision4/Run54/) | Setting-matched random candidate selection |
+| [Run55](Revision4/Run55/) | P1 device reconstruction and donor-profile audits |
+| [Run56](Revision4/Run56/) | P2-H device reconstruction and parameter audits |
+| [Run57](Revision4/Run57/) | Numerical and physical acceptance checks |
+| [Run58](Revision4/Run58/) | Bootstrap comparisons, sensitivity analyses and Figure 11 |
+| [Run59](Revision4/Run59/) | Literature and material-parameter evidence |
+| [Run60/EXP10](Revision4/Run60/EXP10/) | External CsSnI3 numerical benchmark |
+| [Run61](Revision4/Run61/) | Benchmark performance, recombination analysis and Figure 12 |
+| [recheck](Revision4/recheck/) | Reproduction of Table S47 statistics |
+
+Detailed documentation is provided in [Revision4/README.md](Revision4/README.md).
+
+### Setting-matched random control
+
+Twenty candidates were selected from the eligible screening pool without prediction-based ranking or filtering, using random seed 42.
+
+The selection was restricted to matched-support candidates satisfying the following absorber settings:
+
+- Acceptor concentration: 1e19 cm^-3.
+- Initial defect density: 1e14 cm^-3.
+- Absorber thickness: 900–1200 nm.
+- Maximum selected devices per absorber: two.
+
+The selected random-control cohort was compared with 25 unique historical machine-learning-selected devices satisfying the corresponding initial setting constraints.
+
+Fifteen P1 and fourteen P2-H random-control results passed the numerical and physical acceptance checks. Unaccepted devices are retained in the audit records and excluded from the primary accepted-result summaries.
+
+| Setting | Historical ML devices | Accepted random devices | ML mean PCE (%) | Random mean PCE (%) | Mean difference (percentage points) | 95% device-bootstrap CI |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| P1 | 25 | 15/20 | 29.06 | 13.02 | 16.04 | [11.07, 20.78] |
+| P2-H | 25 | 14/20 | 20.99 | 9.06 | 11.93 | [7.19, 16.54] |
+
+The primary bootstrap analysis uses 10,000 replicates. Absorber-level bootstrap comparisons and missing-result sensitivity analyses are also included.
+
+The cohorts are matched by specified initial absorber settings rather than by individual device or absorber identity. Differences in absorber composition, historical selection and numerical acceptance remain. These comparisons do not establish a causal advantage or experimental superiority.
+
+### External numerical benchmark
+
+An external CsSnI3-based numerical device was reconstructed using literature-reported parameters and evaluated under P0, P1 and P2-H settings.
+
+Reference: Hossain et al., *RSC Advances*, 2023, 13, 23514–23537.
+
+DOI: https://doi.org/10.1039/D3RA02910G
+
+| Setting | PCE (%) |
+| --- | ---: |
+| Published numerical reference | 24.73 |
+| P0 reconstruction | 31.7542 |
+| P1 reconstruction | 30.6230 |
+| P2-H reconstruction | 21.2226 |
+
+The supplementary archive includes the device definitions, parameter audits, available raw simulation outputs, numerical consistency checks, photovoltaic parameter comparisons, recombination analysis and associated figures.
+
+The benchmark is a literature-based numerical reconstruction, not experimental validation. Differences in incompletely reported parameters and physical assumptions remain relevant to the comparison.
+
+### Reproduction of Table S47
+
+The `Revision4/recheck/` directory contains:
+
+- `recheck_backvalidation.py`
+- `devices38.csv`
+- `P1_matched_1405.csv`
+- `output.txt`
+
+Run the analysis using:
+
+```sh
+python -m pip install -r Revision4/requirements.txt
+
+python Revision4/recheck/recheck_backvalidation.py
+```
+
+The reproduced output was verified against the archived reference output after normalization of line endings.
+
+This historical analysis is distinct from the newly added setting-matched random-control comparison. The two analyses should not be combined or interpreted as using the same control cohort.
+
+### Revision 4 statistical analysis and figures
+
+The Run57 analysis requires the seven archived raw SCAPS ZIP files, `Revision4_Integrated_Inputs.zip`, and `Run55_P0_Source_Index.csv` in a common input directory.
+
+The Run58 plotting script accepts the archived `Revision4_Run58_59_Inputs.zip` as its input.
+
+The Run61 analysis uses the archived EXP10 simulation outputs and the corresponding SQ reference information.
+
+Inspect the scripts, argument definitions and accompanying archive documentation before execution.
+
+Some reconstruction and candidate-selection scripts depend on historical datasets and source DEF files. The `SCAPS_PROJECT_HOME` and `SCAPS_REVISION4_ROOT` environment variables configure supported project paths. Additional local path configuration may be required.
+
+Not all original recovery-scan scripts are available. Available raw outputs, attempt records and acceptance audits are retained to document the numerical workflow.
+
+## Release checklist and reproducibility limitations
+
+The root-level `FILE_MANIFEST.tsv` is retained as a historical archive manifest and does not represent a complete checksum inventory of the current repository.
+
+Datasets S8 and S9 include separate documentation and file-integrity records within their corresponding supplementary archives.
+
+See [release_notes/RELEASE_CHECKLIST.md](release_notes/RELEASE_CHECKLIST.md) for the original release checks, [README_revision2.md](README_revision2.md) for the revision 2 workflow, and [Revision4/README.md](Revision4/README.md) for the additional revision 4 documentation.
 
 The repository retains historical working archives alongside the released analysis code. A syntax check alone is not an end-to-end reproducibility test.
 
-Some historical inputs, trained model binaries and prediction records are unavailable or are not included in the public archive. Consequently, complete end-to-end reproduction of every historical experiment is not guaranteed.
+Some historical inputs, trained model binaries, prediction records and recovery-scan scripts are unavailable or are not included in the public archive. Consequently, complete end-to-end reproduction of every historical analysis is not guaranteed.
+
+The additional validation and benchmarking analyses assess computational consistency and sensitivity to prescribed physical assumptions. Experimental validation remains necessary.
 
 ## Data and code availability
 
-- **Dataset version:** 1.1.0 (Datasets S1–S8)
-- **Zenodo DOI:** [10.5281/zenodo.25486464](https://doi.org/10.5281/zenodo.25486464)
-- **Code version:** [v1.1.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.1.0)
+- **Dataset version:** 1.3.0 (Datasets S1–S9)
+- **Zenodo DOI:** [10.5281/zenodo.25628097](https://doi.org/10.5281/zenodo.25628097)
+- **Code version:** [v1.3.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0)
 - **Code repository:** https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
-- **Previous dataset version:** [v1.0.0](https://doi.org/10.5281/zenodo.25148012)
-- **Previous code release:** [v1.0.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.0.0)
+
+### Previous releases
+
+| Version | Dataset | Code |
+| --- | --- | --- |
+| 1.0.0 | [Zenodo](https://doi.org/10.5281/zenodo.25148012) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.0.0) |
+| 1.1.0 | [Zenodo](https://doi.org/10.5281/zenodo.25486464) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.1.0) |
+| 1.2.0 | [Zenodo](https://doi.org/10.5281/zenodo.25563119) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.2.0) |
 
 ## License and third-party materials
 
@@ -165,16 +319,18 @@ Third-party materials remain subject to their respective rights and licenses. Th
 
 No third-party paper PDFs, notebook photographs, SCAPS installer or model binaries are intentionally included.
 
-SCAPS-1D is distributed by the University of Ghent and must be obtained separately.
+SCAPS-1D is distributed by Ghent University and must be obtained separately.
 
 ## Citation and reuse
 
 When using these materials, please cite the versioned Zenodo dataset:
 
-https://doi.org/10.5281/zenodo.25486464
+https://doi.org/10.5281/zenodo.25628097
 
-Please also cite the corresponding GitHub code release when available and the associated manuscript when bibliographic details are available.
+Please also cite the corresponding GitHub code release and the associated manuscript when bibliographic details are available.
+
+Software citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 Reuse is subject to the applicable licenses and third-party rights.
 
-All reported photovoltaic performance values are computational simulation results rather than experimental measurements.
+All photovoltaic performance values generated in this study are computational simulation results rather than experimental measurements.
