@@ -1,0 +1,288 @@
+clear simulations
+load definitionfile R56_004_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_004_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_004_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_005_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_005_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_005_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_006_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_006_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_006_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_007_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_007_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_007_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_009_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_009_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_009_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_010_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_010_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_010_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_011_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_011_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_011_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_012_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_012_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_012_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_013_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_013_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_013_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_014_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_014_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_014_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_015_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_015_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_015_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_016_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_016_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_016_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_017_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_017_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_017_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_018_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_018_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_018_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_019_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_019_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_019_P2H_V14.txt
+
+clear simulations
+load definitionfile R56_020_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_020_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_020_P2H_V14.txt
+

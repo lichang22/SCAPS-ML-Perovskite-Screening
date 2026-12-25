@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated manuscript."
+title: "SCAPS-ML-Perovskite-Screening"
+type: software
+version: "1.3.0"
+authors:
+  - family-names: Li
+    given-names: Changxiang
+  - family-names: Lu
+    given-names: Fake
+  - family-names: Han
+    given-names: Junlei
+  - family-names: Huang
+    given-names: Fuyang
+  - family-names: Zhang
+    given-names: Zhongyu
+  - family-names: Liu
+    given-names: Tong
+  - family-names: Xie
+    given-names: Zaixin
+  - family-names: Duan
+    given-names: Zhuoqi
+  - family-names: Hu
+    given-names: Yongmao
+  - family-names: Zhou
+    given-names: Bao
+repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"

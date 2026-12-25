@@ -1,0 +1,17 @@
+clear simulations
+load definitionfile R60_EXP10_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.01
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R60_EXP10_P1.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R60_EXP10_P1.txt

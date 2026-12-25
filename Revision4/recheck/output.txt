@@ -1,0 +1,29 @@
+P1 ML-control 15.86 device [10.44, 21.26] absorber [10.97, 21.60]
+  Full-data n=9 mean 30.79, minus control 17.58 [12.44, 22.66]
+  Original  n=7 mean 26.47, minus control 13.26 [4.55, 20.82]
+  P0        n=8 mean 31.48, minus control 18.28 [13.31, 23.31]
+  P1        n=9 mean 28.38, minus control 15.18 [9.69, 20.88]
+  P1 minus P0 strategy -3.10 [-5.71, -0.76]
+  MBE {'Full-data': np.float64(2.51), 'Original': np.float64(2.86), 'P0': np.float64(2.61), 'P1': np.float64(1.13)} SD {'Full-data': np.float64(5.11), 'Original': np.float64(5.71), 'P0': np.float64(5.58), 'P1': np.float64(5.54)}
+  SD(P1)-SD(Original) -0.17 [-0.88, 0.48]
+P2L ML-control 14.43 device [8.99, 19.83] absorber [9.25, 20.82]
+  Full-data n=9 mean 30.03, minus control 17.09 [12.11, 22.32]
+  Original  n=7 mean 24.04, minus control 11.11 [2.62, 18.50]
+  P0        n=8 mean 30.96, minus control 18.02 [13.12, 22.90]
+  P1        n=9 mean 25.00, minus control 12.06 [6.05, 18.15]
+  P1 minus P0 strategy -5.96 [-9.83, -2.31]
+  MBE {'Full-data': np.float64(3.71), 'Original': np.float64(4.07), 'P0': np.float64(3.81), 'P1': np.float64(2.33)} SD {'Full-data': np.float64(5.53), 'Original': np.float64(6.22), 'P0': np.float64(6.01), 'P1': np.float64(6.1)}
+  SD(P1)-SD(Original) -0.12 [-0.78, 0.46]
+P2H ML-control 10.23 device [5.15, 15.31] absorber [4.99, 15.99]
+  Full-data n=9 mean 24.45, minus control 13.68 [8.70, 18.64]
+  Original  n=7 mean 16.49, minus control 5.72 [-1.64, 12.75]
+  P0        n=8 mean 24.64, minus control 13.87 [9.20, 18.62]
+  P1        n=9 mean 16.53, minus control 5.77 [-0.58, 12.03]
+  P1 minus P0 strategy -8.10 [-14.07, -2.58]
+  MBE {'Full-data': np.float64(8.65), 'Original': np.float64(9.0), 'P0': np.float64(8.75), 'P1': np.float64(7.27)} SD {'Full-data': np.float64(6.62), 'Original': np.float64(7.3), 'P0': np.float64(7.09), 'P1': np.float64(7.14)}
+  SD(P1)-SD(Original) -0.16 [-0.71, 0.28]
+absorber settings, ML: {(19.0, 14.0): 25}
+controls: {(14.0, 14.0): 4, (15.0, 14.0): 2, (15.0, 15.0): 3, (16.0, 15.0): 1, (16.0, 18.0): 1, (17.0, 14.0): 1, (18.0, 18.0): 1}
+database P1, NA=1e19, Nt=1e14, d>=0 nm: n=320, absorbers=45, mean 23.02, absorber-balanced 20.14
+database P1, NA=1e19, Nt=1e14, d>=800 nm: n=211, absorbers=36, mean 24.07, absorber-balanced 21.69
+database P1, NA=1e19, Nt=1e14, d>=900 nm: n=204, absorbers=34, mean 24.29, absorber-balanced 21.58
