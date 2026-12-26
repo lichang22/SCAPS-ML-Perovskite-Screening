@@ -1,11 +1,11 @@
 
 # SCAPS-ML-Perovskite-Screening
 
-Code companion to *Leakage-aware and physics-constrained machine-learning screening of A3BX3-, A3BX- and ABX3-based solar cells from SCAPS-1D simulations*.
+Code companion to *Leakage-aware and physics-checked machine-learning screening of A3BX3-, A3BX- and ABX3-based solar cells from SCAPS-1D simulations*.
 
-Research code version v1.3.0. Supporting datasets version 1.3.0 (Datasets S1–S9).
+Research code version v1.4.0. Supporting datasets version 1.4.0 (Datasets S1–S10).
 
-- **Zenodo dataset:** [10.5281/zenodo.25628097](https://doi.org/10.5281/zenodo.25628097)
+- **Zenodo dataset:** [10.5281/zenodo.25656687](https://doi.org/10.5281/zenodo.25656687)
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
 
@@ -21,15 +21,17 @@ The revision 3 update extends the validation workflow through device-architectur
 
 The revision 4 update introduces a setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap uncertainty estimates, missing-result sensitivity analyses, and an external literature-based CsSnI3 numerical benchmark under P0, P1 and P2-H settings.
 
+The revision 5 update adds a database Top20 P2-H control, a literature-informed comparison with the experimental CsSnI3 device of Ye et al. (2021), and a corrected Hossain et al. (2023) numerical benchmark.
+
 The original 1,442 matched configurations are retained for historical traceability. The reduced dataset of 1,405 configurations is used to reassess matched-label learning performance after voltage-flag exclusion. The original candidate-screening models are retained for the screening and back-validation comparisons.
 
-The complete two-million-candidate prediction pool, 180 trained model binaries and some historical raw simulation/prediction files are not included. All device performance values generated in this study are computational simulation results rather than experimental measurements.
+The complete two-million-candidate prediction pool, 180 trained model binaries and some historical raw simulation/prediction files are not included. All device performance values generated in this study are computational simulation results rather than experimental measurements. Dataset S10 additionally includes explicitly identified experimental reference values from the cited literature.
 
 ## Repository layout
 
 The original numbered directories (`01_database` through `07_figures`) are retained as historical working archives. Their original filenames and scripts are kept for traceability. Earlier provisional reconstruction records, including the 1,176-pair working stage, are not the final 1,442-pair dataset.
 
-Use the `analysis/` and `figures/` directories for the original final analysis code where available, the Run42–Run47 directories for revision 2 analyses, and the `Revision3/` and `Revision4/` directories for subsequent analyses. Do not mix legacy, original matched and filtered matched training labels.
+Use the `analysis/` and `figures/` directories for the original final analysis code where available, the Run42–Run47 directories for revision 2 analyses, and the `Revision3/`, `Revision4/` and `Revision5/` directories for subsequent analyses. Do not mix legacy, original matched and filtered matched training labels.
 
 | Directory or file | Description |
 | --- | --- |
@@ -44,12 +46,14 @@ Use the `analysis/` and `figures/` directories for the original final analysis c
 | [`Revision3/`](Revision3/) | Architecture audits, P2-H sensitivity analysis and statistical comparisons |
 | [`Revision4/`](Revision4/) | Setting-matched random-control validation and external numerical benchmarking |
 | [`Revision4/recheck/`](Revision4/recheck/) | Table S47 analysis scripts, input data and reference output |
+| [`Revision5/`](Revision5/) | Database Top20 control and external benchmark updates |
+| [`Revision5/recheck2/`](Revision5/recheck2/) | Database-ranking inputs and analysis scripts |
 | [`requirements-training.txt`](requirements-training.txt) | Recorded major training dependencies |
 | [`requirements-figures.txt`](requirements-figures.txt) | Plotting dependencies |
 | [`CITATION.cff`](CITATION.cff) | Software citation metadata |
 | [`LICENSE`](LICENSE) | MIT License for the authorized original research code |
 
-The original `data_index/Dataset_index.csv` describes Datasets S1–S7. Datasets S8 and S9 have separate documentation and file-integrity information within their corresponding ZIP archives.
+The original `data_index/Dataset_index.csv` describes Datasets S1–S7. Datasets S8–S10 have separate documentation and file-integrity information within their corresponding ZIP archives.
 
 Internal Run identifiers are retained for traceability.
 
@@ -63,7 +67,7 @@ The recorded original training environment uses Python 3.10.12. SciPy is not pin
 
 The versioned data archive is maintained on Zenodo.
 
-**Version 1.3.0:** https://doi.org/10.5281/zenodo.25628097
+**Version 1.4.0:** https://doi.org/10.5281/zenodo.25656687
 
 | Dataset | Description |
 | --- | --- |
@@ -71,18 +75,20 @@ The versioned data archive is maintained on Zenodo.
 | S2 | Literature numerical-evidence audit of 152 material parameter profiles |
 | S3 | Matched physical reconstruction of 1,442 device configurations |
 | S4 | Matched-label machine-learning results, grouped validation and model interpretation |
-| S5 | Physics-constrained candidate-screening summaries and ranked selections |
+| S5 | Physics-checked candidate-screening summaries and ranked selections |
 | S6 | Unified-condition SCAPS-1D back-validation and numerical verification |
 | S7 | Controlled parameter sensitivity and literature-evidence-filtered ablation |
 | S8 | Additional validation and robustness analyses conducted during revisions 2 and 3 |
 | S9 | Setting-matched random-control validation, external numerical benchmarking and Table S47 reproduction records |
+| S10 | Database Top20 P2-H control, Ye experimental-reference comparison and corrected Hossain numerical benchmark |
 
-The version 1.3.0 Zenodo archive contains the following files:
+The version 1.4.0 Zenodo archive contains the following files:
 
 - `Supplementary_Datasets_S1-S7.zip`
 - `Dataset_S8_Additional_Validation_and_Robustness.zip`
 - `Dataset_S8_Revision3_v1.2.0.zip`
 - `Dataset_S9_Revision4_v1.3.0.zip`
+- `Dataset_S10_Revision5_v1.4.0.zip`
 - `DATA_DICTIONARY.txt`
 - `Dataset_index.csv`
 - `README_EN.txt`
@@ -224,7 +230,9 @@ The primary bootstrap analysis uses 10,000 replicates. Absorber-level bootstrap 
 
 The cohorts are matched by specified initial absorber settings rather than by individual device or absorber identity. Differences in absorber composition, historical selection and numerical acceptance remain. These comparisons do not establish a causal advantage or experimental superiority.
 
-### External numerical benchmark
+### External numerical benchmark (historical revision 4 results)
+
+The P0 and P1 values below are superseded by the corrected revision 5 benchmark; they are retained for historical traceability.
 
 An external CsSnI3-based numerical device was reconstructed using literature-reported parameters and evaluated under P0, P1 and P2-H settings.
 
@@ -278,11 +286,54 @@ Some reconstruction and candidate-selection scripts depend on historical dataset
 
 Not all original recovery-scan scripts are available. Available raw outputs, attempt records and acceptance audits are retained to document the numerical workflow.
 
+## Revision 5: Database controls and external benchmarking
+
+The revision 5 update adds [Revision5/](Revision5/) and `Dataset_S10_Revision5_v1.4.0.zip`. The data archive includes the original `recheck2` files, simulation definitions, raw SCAPS-1D outputs, statistical results, parameter evidence, analysis scripts and audit records from the three final result archives.
+
+### Database Top20 P2-H control
+
+Twenty configurations ranked by original database PCE were reconstructed under P2-H using their corresponding P1 definitions. The absorber defect-density floor was 1e16 cm^-3, and the electron and hole capture cross-section floors at both absorber interfaces were 1e-15 cm^2. Values above the floors and other parameters were retained.
+
+| Cohort | Accepted devices | Mean PCE (%) |
+| --- | ---: | ---: |
+| Database Top20 | 20/20 | 23.387715 |
+| ML25 | 25/25 | 20.993420 |
+
+The mean difference (ML minus database) was -2.394295 percentage points, with a 95% device-bootstrap CI of [-5.485771, 0.460390] (10,000 resamples, seed 42). This comparison does not establish a statistically significant advantage of ML selection over direct database ranking. The cohorts are not strictly matched in absorber identity and thickness.
+
+### Ye et al. experimental-reference comparison
+
+Reference: https://doi.org/10.1021/acsenergylett.1c00342
+
+| Setting | Voc (V) | Jsc (mA/cm^2) | FF (%) | PCE (%) |
+| --- | ---: | ---: | ---: | ---: |
+| Published experimental reference | 0.64 | 21.81 | 72.1 | 10.10 |
+| P0 | 0.944801 | 23.841027 | 74.9137 | 16.8743 |
+| P1 | 0.943974 | 23.826661 | 74.9015 | 16.8467 |
+| P2-H | 0.809332 | 22.829500 | 73.9948 | 13.6718 |
+
+The reconstruction retains ICBA, uses an equivalent ITO contact boundary and adopts layer thicknesses from supplementary literature rather than verified experimental thicknesses of the Ye device. No target-efficiency fitting was performed. This is a literature-informed comparison, not an exact experimental replication.
+
+### Corrected Hossain et al. numerical benchmark
+
+Reference: https://doi.org/10.1039/D3RA02910G
+
+| Setting | PCE (%) |
+| --- | ---: |
+| Published numerical reference | 24.73 |
+| Corrected P0 | 29.8183 |
+| Corrected P1 | 29.2145 |
+| Retained P2-H | 21.2226 |
+
+The P0 and P1 interface capture cross-sections were corrected according to the literature. The P2-H capture cross-section floors supersede the corrected values; the previous P2-H result was retained. Final-device resistance settings were not unambiguously established from the source. This remains a numerical benchmark rather than experimental validation.
+
+See [Revision5/README.md](Revision5/README.md) and Dataset S10 for archive contents and limitations. The original result archives are retained without modification.
+
 ## Release checklist and reproducibility limitations
 
 The root-level `FILE_MANIFEST.tsv` is retained as a historical archive manifest and does not represent a complete checksum inventory of the current repository.
 
-Datasets S8 and S9 include separate documentation and file-integrity records within their corresponding supplementary archives.
+Datasets S8–S10 include separate documentation and file-integrity records within their corresponding supplementary archives.
 
 See [release_notes/RELEASE_CHECKLIST.md](release_notes/RELEASE_CHECKLIST.md) for the original release checks, [README_revision2.md](README_revision2.md) for the revision 2 workflow, and [Revision4/README.md](Revision4/README.md) for the additional revision 4 documentation.
 
@@ -294,9 +345,9 @@ The additional validation and benchmarking analyses assess computational consist
 
 ## Data and code availability
 
-- **Dataset version:** 1.3.0 (Datasets S1–S9)
-- **Zenodo DOI:** [10.5281/zenodo.25628097](https://doi.org/10.5281/zenodo.25628097)
-- **Code version:** [v1.3.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0)
+- **Dataset version:** 1.4.0 (Datasets S1–S10)
+- **Zenodo DOI:** [10.5281/zenodo.25656687](https://doi.org/10.5281/zenodo.25656687)
+- **Code version:** [v1.4.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.4.0)
 - **Code repository:** https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
@@ -308,6 +359,7 @@ The additional validation and benchmarking analyses assess computational consist
 | 1.0.0 | [Zenodo](https://doi.org/10.5281/zenodo.25148012) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.0.0) |
 | 1.1.0 | [Zenodo](https://doi.org/10.5281/zenodo.25486464) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.1.0) |
 | 1.2.0 | [Zenodo](https://doi.org/10.5281/zenodo.25563119) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.2.0) |
+| 1.3.0 | [Zenodo](https://doi.org/10.5281/zenodo.25628097) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0) |
 
 ## License and third-party materials
 
@@ -325,7 +377,7 @@ SCAPS-1D is distributed by Ghent University and must be obtained separately.
 
 When using these materials, please cite the versioned Zenodo dataset:
 
-https://doi.org/10.5281/zenodo.25628097
+https://doi.org/10.5281/zenodo.25656687
 
 Please also cite the corresponding GitHub code release and the associated manuscript when bibliographic details are available.
 
@@ -333,4 +385,4 @@ Software citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 Reuse is subject to the applicable licenses and third-party rights.
 
-All photovoltaic performance values generated in this study are computational simulation results rather than experimental measurements.
+All photovoltaic performance values generated in this study are computational simulation results rather than experimental measurements. Dataset S10 additionally includes explicitly identified experimental reference values from the cited literature.
