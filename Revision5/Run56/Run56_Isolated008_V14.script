@@ -1,0 +1,18 @@
+clear simulations
+load definitionfile R56_008_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R56_008_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R56_008_P2H_V14.txt
+

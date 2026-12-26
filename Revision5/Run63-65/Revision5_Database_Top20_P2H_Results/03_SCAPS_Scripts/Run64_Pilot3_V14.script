@@ -1,0 +1,54 @@
+clear simulations
+load definitionfile R64_001_M06542_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R64_001_M06542_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R64_001_M06542_P2H_V14.txt
+
+clear simulations
+load definitionfile R64_002_M06548_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R64_002_M06548_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R64_002_M06548_P2H_V14.txt
+
+clear simulations
+load definitionfile R64_003_M07934_P2H.def
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R64_003_M07934_P2H_V14.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R64_003_M07934_P2H_V14.txt
+

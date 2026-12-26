@@ -1,0 +1,306 @@
+clear simulations
+load definitionfile R55_004_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_004_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_004_P1_V12.txt
+
+clear simulations
+load definitionfile R55_005_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_005_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_005_P1_V12.txt
+
+clear simulations
+load definitionfile R55_006_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_006_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_006_P1_V12.txt
+
+clear simulations
+load definitionfile R55_007_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_007_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_007_P1_V12.txt
+
+clear simulations
+load definitionfile R55_008_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_008_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_008_P1_V12.txt
+
+clear simulations
+load definitionfile R55_009_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_009_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_009_P1_V12.txt
+
+clear simulations
+load definitionfile R55_010_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_010_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_010_P1_V12.txt
+
+clear simulations
+load definitionfile R55_011_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_011_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_011_P1_V12.txt
+
+clear simulations
+load definitionfile R55_012_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_012_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_012_P1_V12.txt
+
+clear simulations
+load definitionfile R55_013_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_013_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_013_P1_V12.txt
+
+clear simulations
+load definitionfile R55_014_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_014_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_014_P1_V12.txt
+
+clear simulations
+load definitionfile R55_015_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_015_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_015_P1_V12.txt
+
+clear simulations
+load definitionfile R55_016_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_016_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_016_P1_V12.txt
+
+clear simulations
+load definitionfile R55_017_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_017_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_017_P1_V12.txt
+
+clear simulations
+load definitionfile R55_018_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_018_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_018_P1_V12.txt
+
+clear simulations
+load definitionfile R55_019_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_019_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_019_P1_V12.txt
+
+clear simulations
+load definitionfile R55_020_P1.def
+action iv.startV 0
+action iv.stopV 1.2
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv R55_020_P1_V12.iv
+get characteristics.voc xvalue
+get characteristics.jsc yvalue
+get characteristics.ff zvalue
+get characteristics.eta uvalue
+save scriptvariables R55_020_P1_V12.txt
+

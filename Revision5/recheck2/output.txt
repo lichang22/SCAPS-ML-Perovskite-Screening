@@ -1,0 +1,11 @@
+ML n=25 mean 29.06 max 32.10 absorbers 13
+database below_SQ=False cap=2 n=20 mean 29.96 max 32.22 absorbers 11 ML_setting 20 diff -0.90 [-3.52, 1.27]
+database below_SQ=False cap=2 n=25 mean 29.92 max 32.22 absorbers 14 ML_setting 23 diff -0.86 [-3.42, 1.18]
+database below_SQ=False cap=1 n=10 mean 30.20 max 32.05 absorbers 10 ML_setting 10 diff -1.14 [-3.92, 1.37]
+database below_SQ=True cap=2 n=20 mean 30.47 max 31.78 absorbers 11 ML_setting 14 diff -1.41 [-3.88, 0.41]
+database below_SQ=True cap=2 n=25 mean 30.35 max 31.78 absorbers 13 ML_setting 18 diff -1.29 [-3.73, 0.48]
+database below_SQ=True cap=1 n=10 mean 30.64 max 31.78 absorbers 10 ML_setting 7 diff -1.58 [-4.08, 0.33]
+ML devices above the best database P1 value of the same absorber: 8 of 25
+best database P1 value 32.22
+P1 unassessed ML = 0 and unassessed random = SQ: difference 6.89
+P2H unassessed ML = 0 and unassessed random = SQ: difference 2.57
