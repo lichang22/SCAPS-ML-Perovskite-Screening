@@ -1,10 +1,9 @@
-
 cff-version: 1.2.0
 message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
 title: "SCAPS-ML-screening: analysis and plotting code"
 type: software
-version: "1.4.0"
-date-released: "2026-12-26"
+version: "1.5.0"
+date-released: "2026-12-27"
 license: MIT
 
 authors:
@@ -31,9 +30,9 @@ authors:
 
 repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"
 
-url: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.4.0"
+url: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.5.0"
 
-abstract: "Research code supporting leakage-aware and physics-checked machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. This release retains the previous machine-learning workflows, bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, architecture audits, P2-L and P2-H back-validation, and screening-strategy comparisons. It also retains the setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap analyses, missing-result sensitivity analyses, external literature-based CsSnI3 numerical benchmarking, and the scripts and input data supporting Table S47. Version 1.4.0 additionally includes the original recheck2 analysis files, P2-H simulations of the top 20 database configurations, bootstrap comparisons with the ML-selected cohort, a literature-informed reconstruction of the experimental CsSnI3 device reported by Ye et al. (2021) under P0, P1 and P2-H settings, and the corrected Hossain et al. (2023) numerical benchmark using literature-reported interface capture cross-sections. The Ye reconstruction uses literature-derived layer thicknesses and an equivalent ITO contact boundary rather than an exact experimental replication. The Hossain comparison remains a numerical benchmark rather than experimental validation. The associated supplementary datasets S1-S10 are archived on Zenodo."
+abstract: "Research code supporting leakage-aware and physics-checked machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. This release retains the previous machine-learning workflows, bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, architecture audits, P2-L and P2-H back-validation, and screening-strategy comparisons. It also retains the setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap analyses, missing-result sensitivity analyses, external literature-based CsSnI3 numerical benchmarking, and the scripts and input data supporting Table S47. Version 1.4.0 introduced the original recheck2 analysis files, P2-H simulations of the top 20 database configurations, bootstrap comparisons with the ML-selected cohort, a literature-informed reconstruction of the experimental CsSnI3 device reported by Ye et al. (2021) under P0, P1 and P2-H settings, and the corrected Hossain et al. (2023) numerical benchmark using literature-reported interface capture cross-sections. Version 1.5.0 retains these materials and extends Dataset S10 with the recheck3 files, scripts and data for Figure 11 and the P2-H comparison in Table S55, simulations of the Ye CsSnI3 cell with a 500 nm absorber under P0, P1 and P2-H, a rerun of the source simulation of Prabhu (2026) with its published inputs, and corrected parameter-source documentation. The Prabhu rerun did not reproduce the published baseline efficiency (simulated PCE 18.97%, reported 13.75%). The new 500 nm absorber simulations and Prabhu benchmark rerun used SCAPS-1D 3.3.10, whereas the remaining simulations used SCAPS-1D 3.3.07. The Ye reconstruction remains a literature-informed comparison rather than an exact experimental replication. The Hossain and Prabhu comparisons constitute numerical benchmarking rather than experimental validation. The associated supplementary datasets S1-S10 are archived on Zenodo."
 
 keywords:
   - "SCAPS-1D"
@@ -76,8 +75,8 @@ references:
         family-names: "Hu"
       - given-names: "Bao"
         family-names: "Zhou"
-    version: "1.4.0"
-    doi: "10.5281/zenodo.25656687"
-    url: "https://doi.org/10.5281/zenodo.25656687"
+    version: "1.5.0"
+    doi: "10.5281/zenodo.25677932"
+    url: "https://doi.org/10.5281/zenodo.25677932"
     year: 2026
-    scope: "Supporting datasets S1-S10, including the original simulation database, literature numerical-evidence audit, matched physical reconstruction, machine-learning results, candidate screening, numerical back-validation, sensitivity analyses, setting-matched random-control validation, external numerical benchmarking, Table S47 reproduction records, recheck2 analysis files, database Top20 P2-H simulations, bootstrap comparisons, literature-informed experimental-device reconstruction, corrected numerical benchmarking, raw SCAPS-1D outputs, parameter-source documentation, and associated analysis and audit records."
+    scope: "Supporting datasets S1-S10, including the original simulation database, literature numerical-evidence audit, matched physical reconstruction, machine-learning results, candidate screening, numerical back-validation, sensitivity analyses, setting-matched random-control validation, external numerical benchmarking, Table S47 reproduction records, recheck2 analysis files, database Top20 P2-H simulations, bootstrap comparisons, literature-informed experimental-device reconstruction, corrected numerical benchmarking, raw SCAPS-1D outputs, parameter-source documentation, and associated analysis and audit records. Version 1.5.0 extends Dataset S10 with recheck3, scripts and data for Figure 11 and the P2-H comparison in Table S55, Ye 500 nm absorber simulations, the Prabhu benchmark rerun, and corrected parameter-source documentation."
