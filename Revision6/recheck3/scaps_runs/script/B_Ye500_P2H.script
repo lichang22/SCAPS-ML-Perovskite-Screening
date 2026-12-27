@@ -1,0 +1,17 @@
+clear simulations
+load definitionfile B_Ye500_P2H.def
+action spectrumfile AM1_5G 1 sun.spe
+action light
+action intensity.T 100
+action workingpoint.temperature 300
+action iv.startV 0
+action iv.stopV 1.4
+action iv.increment 0.02
+action iv.stopafterVoc 1
+action iv.checkaction 1
+action cv.checkaction 0
+action cf.checkaction 0
+action qe.checkaction 0
+calculate singleshot
+save results.iv B_Ye500_P2H.iv
+set quitscript.quitSCAPS

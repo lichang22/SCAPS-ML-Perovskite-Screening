@@ -1,0 +1,17 @@
+                             0          1
+setting                     P1        P2H
+ML_mean              29.059452   20.99342
+DB_mean              29.960755  23.387715
+ML_median              31.1175    24.2128
+DB_median             31.32455   24.32535
+ML_max                  32.096    29.2707
+DB_max                 32.2201     27.442
+ML_below_20                  1          9
+DB_below_20                  0          2
+difference           -0.901303  -2.394295
+CI_low               -3.515275  -5.485771
+CI_high                1.27263    0.46039
+cluster_low          -4.270981  -6.285377
+cluster_high          1.920629   0.987374
+ML_shared_absorber          18         18
+ML_above_best_of_20          4          7

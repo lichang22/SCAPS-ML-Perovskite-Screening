@@ -1,0 +1,101 @@
+﻿Scope,Field,Value,Unit,Source,Limitation
+BCP,d,10.0,nm,Prabhu 2026 Table 1 (simulation input),Thickness proxy; Ye Fig. 4b has SEM scale but no explicit layer thickness in extracted text. 300 nm absorber is not a Ye measurement; SEM suggests a thicker film.
+BCP,Eg,3.5,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,chi,3.8,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,eps,10,1,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Nc,2.2e+18,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Nv,1.8e+19,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,v_th_n,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,v_th_p,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,mu_n,1100.0,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,mu_p,1100.0,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Na(uniform),0.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Nd(uniform),1e+18,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Nt(uniform),100000000000000.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,sigma_n,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,sigma_p,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,Et,0.6,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+BCP,K_rad,0.0,cm^3/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+BCP,c_n_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+BCP,c_p_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+ICBA,d,50.0,nm,Prabhu 2026 Table 1 (simulation input),Thickness proxy; Ye Fig. 4b has SEM scale but no explicit layer thickness in extracted text. 300 nm absorber is not a Ye measurement; SEM suggests a thicker film.
+ICBA,Eg,2,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,chi,3.6,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,eps,9,1,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Nc,2.2e+18,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Nv,1.8e+19,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,v_th_n,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,v_th_p,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,mu_n,0.2,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,mu_p,0.2,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Na(uniform),0.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Nd(uniform),6e+17,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Nt(uniform),1000000000000000.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,sigma_n,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,sigma_p,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,Et,0.6,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+ICBA,K_rad,0.0,cm^3/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+ICBA,c_n_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+ICBA,c_p_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+CsSnI3-PTM,d,300.0,nm,Prabhu 2026 Table 1 (simulation input),Thickness proxy; Ye Fig. 4b has SEM scale but no explicit layer thickness in extracted text. 300 nm absorber is not a Ye measurement; SEM suggests a thicker film.
+CsSnI3-PTM,Eg,1.31,eV,Ye 2021 Fig. 1a / SI Note 3,Ye-derived value; chi is negative CBM relative to vacuum.
+CsSnI3-PTM,chi,3.61,eV,Ye 2021 SI Note 3: CBM=-3.61 eV,Ye-derived value; chi is negative CBM relative to vacuum.
+CsSnI3-PTM,eps,29,1,Ye 2021 SI Note 5: approximately 29,Ye-derived value; chi is negative CBM relative to vacuum.
+CsSnI3-PTM,Nc,1e+18,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,Nv,1e+19,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,v_th_n,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,v_th_p,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,mu_n,7.63,cm^2/V/s,Ye 2021 main text SCLC,Ye-derived value; chi is negative CBM relative to vacuum.
+CsSnI3-PTM,mu_p,5.91,cm^2/V/s,Ye 2021 main text SCLC,Ye-derived value; chi is negative CBM relative to vacuum.
+CsSnI3-PTM,Na(uniform),9.999999999999998e+16,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,Nd(uniform),0.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,Nt(uniform),3164999999999999.5,cm^-3,Ye 2021 SCLC trap densities 3.18e15 and 3.15e15 cm^-3,"Arithmetic mean mapped to one neutral SRH defect; assumption, not measured total Nt."
+CsSnI3-PTM,sigma_n,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,sigma_p,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,Et,0.4,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+CsSnI3-PTM,K_rad,0.0,cm^3/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+CsSnI3-PTM,c_n_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+CsSnI3-PTM,c_p_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+PEDOT-PSS,d,50.0,nm,Prabhu 2026 Table 1 (simulation input),Thickness proxy; Ye Fig. 4b has SEM scale but no explicit layer thickness in extracted text. 300 nm absorber is not a Ye measurement; SEM suggests a thicker film.
+PEDOT-PSS,Eg,1.3,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,chi,3.6,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,eps,3.5,1,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Nc,2.2e+18,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Nv,1.8e+19,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,v_th_n,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,v_th_p,10000000.0,cm/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,mu_n,0.045,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,mu_p,0.045,cm^2/V/s,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Na(uniform),5e+19,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Nd(uniform),0.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Nt(uniform),100000000000000.0,cm^-3,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,sigma_n,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,sigma_p,9.999999999999999e-16,cm^2,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,Et,0.6,eV,Prabhu 2026 Table 1 (simulation input),"Supplementary literature parameter, not Ye measurement."
+PEDOT-PSS,K_rad,0.0,cm^3/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+PEDOT-PSS,c_n_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+PEDOT-PSS,c_p_auger,0.0,cm^6/s,P0 protocol / inherited baseline,"Zero in baseline, not measured by Ye."
+ICBA/ CsSnI3-PTM,sigma_n,1e-18,cm^2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+ICBA/ CsSnI3-PTM,sigma_p,1e-18,cm^2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+ICBA/ CsSnI3-PTM,Et,0.17,eV,Prabhu 2026 Table 2,ETL reference interpreted as below lowest EC; paper says above; author DEF unavailable.
+ICBA/ CsSnI3-PTM,N,600000000000.0,cm^-2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+ICBA/ CsSnI3-PTM,type,acceptor,,Prabhu 2026 Table 2,Supplementary simulation parameter.
+ICBA/ CsSnI3-PTM,reference,4,SCAPS code,Prabhu 2026 Table 2,ETL reference interpreted as below lowest EC; paper says above; author DEF unavailable.
+CsSnI3-PTM/ PEDOT-P,sigma_n,1e-16,cm^2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+CsSnI3-PTM/ PEDOT-P,sigma_p,1e-16,cm^2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+CsSnI3-PTM/ PEDOT-P,Et,0.2,eV,Prabhu 2026 Table 2,Supplementary simulation parameter.
+CsSnI3-PTM/ PEDOT-P,N,600000000000.0,cm^-2,Prabhu 2026 Table 2,Supplementary simulation parameter.
+CsSnI3-PTM/ PEDOT-P,type,acceptor,,Prabhu 2026 Table 2,Supplementary simulation parameter.
+CsSnI3-PTM/ PEDOT-P,reference,3,SCAPS code,Prabhu 2026 Table 2,Supplementary simulation parameter.
+Ag rear,Sn,10000000.0,cm/s,Inherited contact assumption,Not Ye-measured.
+Ag rear,Sp,100000.0,cm/s,Inherited contact assumption,Not Ye-measured.
+ITO effective front,Sn,100000.0,cm/s,Inherited contact assumption,Not Ye-measured.
+ITO effective front,Sp,10000000.0,cm/s,Inherited contact assumption,Not Ye-measured.
+Ag rear,work function,4.26,eV,"Modeling assumption; independently supported by Mujahid et al. (2026), Section 3.1.3, DOI: 10.1039/D6RA04398D","Original historical source not established; Prabhu (2026), Fig. 1b, gives 4.3 eV. The independent reference uses 4.26 eV in a different device simulation; not a Ye-measured contact value."
+ITO front,work function,4.7,eV,"Prabhu (2026), Fig. 1b, DOI: 10.1016/j.rineng.2026.114043","Effective contact, not measured on Ye cell. Explicit ITO model failed; no FTO substitution."
+Front,reflection,0.02,fraction,Prabhu calibration,Not Ye measured.
+Device,Rs,1.7,ohm cm^2,Prabhu calibration,Held fixed; inherited from a calibrated simulation.
+Device,Rsh,7150,ohm cm^2,Prabhu calibration,Held fixed; inherited from a calibrated simulation.
+All layers,absorption model,SCAPS traditional sqrt(hv-Eg),,Inherited model,Not measured optical constants.
+Device,temperature,300,K,Study protocol,Set in Action Panel.
+Device,incident power,1000,W/m^2,Study protocol,AM1.5G; Neutral=0; set in Action Panel.
