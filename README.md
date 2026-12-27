@@ -3,9 +3,9 @@
 
 Code companion to *Leakage-aware and physics-checked machine-learning screening of A3BX3-, A3BX- and ABX3-based solar cells from SCAPS-1D simulations*.
 
-Research code version v1.4.0. Supporting datasets version 1.4.0 (Datasets S1–S10).
+Research code version v1.5.0. Supporting datasets version 1.5.0 (Datasets S1–S10).
 
-- **Zenodo dataset:** [10.5281/zenodo.25656687](https://doi.org/10.5281/zenodo.25656687)
+- **Zenodo dataset:** [10.5281/zenodo.25677932](https://doi.org/10.5281/zenodo.25677932)
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
 
@@ -23,6 +23,8 @@ The revision 4 update introduces a setting-matched random-control cohort of 20 d
 
 The revision 5 update adds a database Top20 P2-H control, a literature-informed comparison with the experimental CsSnI3 device of Ye et al. (2021), and a corrected Hossain et al. (2023) numerical benchmark.
 
+The revision 6 update extends Dataset S10 with the recheck3 scripts and data for Figure 11 and Table S55, the Ye device simulations with a 500 nm absorber, the Prabhu (2026) baseline rerun and a corrected parameter-source table.
+
 The original 1,442 matched configurations are retained for historical traceability. The reduced dataset of 1,405 configurations is used to reassess matched-label learning performance after voltage-flag exclusion. The original candidate-screening models are retained for the screening and back-validation comparisons.
 
 The complete two-million-candidate prediction pool, 180 trained model binaries and some historical raw simulation/prediction files are not included. All device performance values generated in this study are computational simulation results rather than experimental measurements. Dataset S10 additionally includes explicitly identified experimental reference values from the cited literature.
@@ -31,7 +33,7 @@ The complete two-million-candidate prediction pool, 180 trained model binaries a
 
 The original numbered directories (`01_database` through `07_figures`) are retained as historical working archives. Their original filenames and scripts are kept for traceability. Earlier provisional reconstruction records, including the 1,176-pair working stage, are not the final 1,442-pair dataset.
 
-Use the `analysis/` and `figures/` directories for the original final analysis code where available, the Run42–Run47 directories for revision 2 analyses, and the `Revision3/`, `Revision4/` and `Revision5/` directories for subsequent analyses. Do not mix legacy, original matched and filtered matched training labels.
+Use the `analysis/` and `figures/` directories for the original final analysis code where available, the Run42–Run47 directories for revision 2 analyses, and the `Revision3/`, `Revision4/`, `Revision5/` and `Revision6/` directories for subsequent analyses. Do not mix legacy, original matched and filtered matched training labels.
 
 | Directory or file | Description |
 | --- | --- |
@@ -48,6 +50,8 @@ Use the `analysis/` and `figures/` directories for the original final analysis c
 | [`Revision4/recheck/`](Revision4/recheck/) | Table S47 analysis scripts, input data and reference output |
 | [`Revision5/`](Revision5/) | Database Top20 control and external benchmark updates |
 | [`Revision5/recheck2/`](Revision5/recheck2/) | Database-ranking inputs and analysis scripts |
+| [`Revision6/`](Revision6/) | Dataset S10 extension and corrected parameter-source documentation |
+| [`Revision6/recheck3/`](Revision6/recheck3/) | Figure 11 and Table S55 data, Ye 500 nm simulations and Prabhu baseline rerun |
 | [`requirements-training.txt`](requirements-training.txt) | Recorded major training dependencies |
 | [`requirements-figures.txt`](requirements-figures.txt) | Plotting dependencies |
 | [`CITATION.cff`](CITATION.cff) | Software citation metadata |
@@ -67,7 +71,7 @@ The recorded original training environment uses Python 3.10.12. SciPy is not pin
 
 The versioned data archive is maintained on Zenodo.
 
-**Version 1.4.0:** https://doi.org/10.5281/zenodo.25656687
+**Version 1.5.0:** https://doi.org/10.5281/zenodo.25677932
 
 | Dataset | Description |
 | --- | --- |
@@ -80,15 +84,16 @@ The versioned data archive is maintained on Zenodo.
 | S7 | Controlled parameter sensitivity and literature-evidence-filtered ablation |
 | S8 | Additional validation and robustness analyses conducted during revisions 2 and 3 |
 | S9 | Setting-matched random-control validation, external numerical benchmarking and Table S47 reproduction records |
-| S10 | Database Top20 P2-H control, Ye experimental-reference comparison and corrected Hossain numerical benchmark |
+| S10 | Database Top20 P2-H control, Ye experimental-reference comparison, corrected Hossain numerical benchmark, and revision 6 extension with Figure 11 and Table S55 records, Ye 500 nm simulations, Prabhu baseline rerun and corrected parameter-source documentation |
 
-The version 1.4.0 Zenodo archive contains the following files:
+The version 1.5.0 Zenodo archive contains the following files:
 
 - `Supplementary_Datasets_S1-S7.zip`
 - `Dataset_S8_Additional_Validation_and_Robustness.zip`
 - `Dataset_S8_Revision3_v1.2.0.zip`
 - `Dataset_S9_Revision4_v1.3.0.zip`
 - `Dataset_S10_Revision5_v1.4.0.zip`
+- `Dataset_S10_Revision6_v1.5.0.zip`
 - `DATA_DICTIONARY.txt`
 - `Dataset_index.csv`
 - `README_EN.txt`
@@ -106,6 +111,7 @@ The original datasets and previously released supplementary archives are retaine
 | 1.1.0 | https://doi.org/10.5281/zenodo.25486464 |
 | 1.2.0 | https://doi.org/10.5281/zenodo.25563119 |
 | 1.3.0 | https://doi.org/10.5281/zenodo.25628097 |
+| 1.4.0 | https://doi.org/10.5281/zenodo.25656687 |
 
 ## Reproduction
 
@@ -301,7 +307,7 @@ Twenty configurations ranked by original database PCE were reconstructed under P
 
 The mean difference (ML minus database) was -2.394295 percentage points, with a 95% device-bootstrap CI of [-5.485771, 0.460390] (10,000 resamples, seed 42). This comparison does not establish a statistically significant advantage of ML selection over direct database ranking. The cohorts are not strictly matched in absorber identity and thickness.
 
-### Ye et al. experimental-reference comparison
+### Ye et al. experimental-reference comparison (300 nm, revision 5)
 
 Reference: https://doi.org/10.1021/acsenergylett.1c00342
 
@@ -329,6 +335,21 @@ The P0 and P1 interface capture cross-sections were corrected according to the l
 
 See [Revision5/README.md](Revision5/README.md) and Dataset S10 for archive contents and limitations. The original result archives are retained without modification.
 
+## Revision 6: Dataset S10 extension and parameter-source corrections
+
+Version 1.5.0 retains all files from version 1.4.0 and extends Dataset S10 through `Dataset_S10_Revision6_v1.5.0.zip`. No Dataset S11 is introduced.
+
+The [Revision6/](Revision6/) directory contains the original `recheck3` files, the corrected `Parameter_Evidence.csv`, English documentation and SHA-256 checksums.
+
+- Scripts and data supporting Figure 11 and the P2-H comparison in Table S55.
+- Simulations of the CsSnI3 cell of Ye et al. with a 500 nm absorber under P0, P1 and P2-H, together with a 300 nm P0 cross-version check.
+- A rerun of the Prabhu (2026) source simulation using its published inputs and associated sensitivity checks. The rerun did not reproduce the published baseline (simulated PCE 18.97%, reported 13.75%).
+- Corrected Ag and ITO work-function source documentation. The Ag value of 4.26 eV is retained as a modelling assumption with independent literature support (DOI: 10.1039/D6RA04398D, Section 3.1.3); its original historical source was not established, and Prabhu Fig. 1b gives 4.3 eV. The ITO value of 4.70 eV is attributed to Prabhu (2026), Fig. 1b (DOI: 10.1016/j.rineng.2026.114043). The simulation values are unchanged. The corrected table supersedes the corresponding parameter-source table in the revision 5 archive.
+
+The 500 nm Ye simulations, Prabhu reruns and 300 nm cross-version check used SCAPS-1D 3.3.10; the earlier simulations used SCAPS-1D 3.3.07. The raw results and device definitions are retained without modification. No new simulation was performed in preparing the release archive.
+
+See [Revision6/README.md](Revision6/README.md) for details. The Prabhu article PDF and the SCAPS-1D program are not included. The existing author list and author order remain unchanged.
+
 ## Release checklist and reproducibility limitations
 
 The root-level `FILE_MANIFEST.tsv` is retained as a historical archive manifest and does not represent a complete checksum inventory of the current repository.
@@ -345,9 +366,9 @@ The additional validation and benchmarking analyses assess computational consist
 
 ## Data and code availability
 
-- **Dataset version:** 1.4.0 (Datasets S1–S10)
-- **Zenodo DOI:** [10.5281/zenodo.25656687](https://doi.org/10.5281/zenodo.25656687)
-- **Code version:** [v1.4.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.4.0)
+- **Dataset version:** 1.5.0 (Datasets S1–S10)
+- **Zenodo DOI:** [10.5281/zenodo.25677932](https://doi.org/10.5281/zenodo.25677932)
+- **Code version:** [v1.5.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.5.0)
 - **Code repository:** https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
 - **Code license:** MIT License
 - **Data license:** CC BY 4.0
@@ -360,6 +381,7 @@ The additional validation and benchmarking analyses assess computational consist
 | 1.1.0 | [Zenodo](https://doi.org/10.5281/zenodo.25486464) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.1.0) |
 | 1.2.0 | [Zenodo](https://doi.org/10.5281/zenodo.25563119) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.2.0) |
 | 1.3.0 | [Zenodo](https://doi.org/10.5281/zenodo.25628097) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0) |
+| 1.4.0 | [Zenodo](https://doi.org/10.5281/zenodo.25656687) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.4.0) |
 
 ## License and third-party materials
 
@@ -377,7 +399,7 @@ SCAPS-1D is distributed by Ghent University and must be obtained separately.
 
 When using these materials, please cite the versioned Zenodo dataset:
 
-https://doi.org/10.5281/zenodo.25656687
+https://doi.org/10.5281/zenodo.25677932
 
 Please also cite the corresponding GitHub code release and the associated manuscript when bibliographic details are available.
 
