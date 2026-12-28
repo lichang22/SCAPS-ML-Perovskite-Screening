@@ -1,82 +1,80 @@
 cff-version: 1.2.0
-message: "Please cite this software, its associated versioned data record, and the corresponding manuscript when using these materials."
-title: "SCAPS-ML-screening: analysis and plotting code"
+message: Please cite this software, the versioned dataset and the associated manuscript.
+title: 'SCAPS-ML-screening: analysis and plotting code'
 type: software
-version: "1.5.0"
-date-released: "2026-12-27"
+version: 1.6.0
+date-released: '2026-12-28'
 license: MIT
-
 authors:
-  - given-names: "Changxiang"
-    family-names: "Li"
-  - given-names: "Fake"
-    family-names: "Lu"
-  - given-names: "Junlei"
-    family-names: "Han"
-  - given-names: "Fuyang"
-    family-names: "Huang"
-  - given-names: "Zhongyu"
-    family-names: "Zhang"
-  - given-names: "Tong"
-    family-names: "Liu"
-  - given-names: "Zaixin"
-    family-names: "Xie"
-  - given-names: "Zhuoqi"
-    family-names: "Duan"
-  - given-names: "Yongmao"
-    family-names: "Hu"
-  - given-names: "Bao"
-    family-names: "Zhou"
-
-repository-code: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening"
-
-url: "https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.5.0"
-
-abstract: "Research code supporting leakage-aware and physics-checked machine-learning screening of perovskite and antiperovskite solar cells based on SCAPS-1D simulations. This release retains the previous machine-learning workflows, bootstrap uncertainty analysis, physical diagnostics of 37 persistent voltage-flagged configurations, filtered matched-label learning using 1,405 configurations, non-radiative recombination sensitivity analysis, architecture audits, P2-L and P2-H back-validation, and screening-strategy comparisons. It also retains the setting-matched random-control cohort of 20 devices, comparisons with 25 unique historical machine-learning-selected devices, device-level and absorber-level bootstrap analyses, missing-result sensitivity analyses, external literature-based CsSnI3 numerical benchmarking, and the scripts and input data supporting Table S47. Version 1.4.0 introduced the original recheck2 analysis files, P2-H simulations of the top 20 database configurations, bootstrap comparisons with the ML-selected cohort, a literature-informed reconstruction of the experimental CsSnI3 device reported by Ye et al. (2021) under P0, P1 and P2-H settings, and the corrected Hossain et al. (2023) numerical benchmark using literature-reported interface capture cross-sections. Version 1.5.0 retains these materials and extends Dataset S10 with the recheck3 files, scripts and data for Figure 11 and the P2-H comparison in Table S55, simulations of the Ye CsSnI3 cell with a 500 nm absorber under P0, P1 and P2-H, a rerun of the source simulation of Prabhu (2026) with its published inputs, and corrected parameter-source documentation. The Prabhu rerun did not reproduce the published baseline efficiency (simulated PCE 18.97%, reported 13.75%). The new 500 nm absorber simulations and Prabhu benchmark rerun used SCAPS-1D 3.3.10, whereas the remaining simulations used SCAPS-1D 3.3.07. The Ye reconstruction remains a literature-informed comparison rather than an exact experimental replication. The Hossain and Prabhu comparisons constitute numerical benchmarking rather than experimental validation. The associated supplementary datasets S1-S10 are archived on Zenodo."
-
+- given-names: Changxiang
+  family-names: Li
+- given-names: Fake
+  family-names: Lu
+- given-names: Junlei
+  family-names: Han
+- given-names: Fuyang
+  family-names: Huang
+- given-names: Zhongyu
+  family-names: Zhang
+- given-names: Tong
+  family-names: Liu
+- given-names: Zaixin
+  family-names: Xie
+- given-names: Zhuoqi
+  family-names: Duan
+- given-names: Yongmao
+  family-names: Hu
+- given-names: Bao
+  family-names: Zhou
+repository-code: https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
+url: https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.6.0
+abstract: Research software for assessing the effects of incomplete recombination physics and high-doping assumptions on simulation-derived labels and machine-learning screening of perovskite and antiperovskite solar cells. Version 1.6.0 adds recheck3–recheck6, database-wide recalculations, multi-round screening, Auger-recombination and doping-constraint assessments, model-free local search, contact-parameter source corrections and reconstruction-sampling audits. Under the additional constraints, the ML and model-free procedures yielded comparable simulated efficiencies. These results are computational rather than experimental validation. The associated datasets S1–S11 are archived on Zenodo.
 keywords:
-  - "SCAPS-1D"
-  - "Perovskite solar cells"
-  - "Antiperovskite solar cells"
-  - "Machine learning"
-  - "Leakage-aware validation"
-  - "Physics-checked screening"
-  - "Radiative recombination"
-  - "Non-radiative recombination"
-  - "Bootstrap analysis"
-  - "Materials screening"
-  - "Setting-matched random control"
-  - "Numerical benchmarking"
-  - "Database-ranking control"
-  - "Experimental-device comparison"
-  - "Reproducibility"
-
+- SCAPS-1D
+- Perovskite solar cells
+- Antiperovskite solar cells
+- Machine learning
+- Leakage-aware validation
+- Physics-checked screening
+- Radiative recombination
+- Non-radiative recombination
+- Auger recombination
+- High-doping assumptions
+- Bootstrap analysis
+- Materials screening
+- Setting-matched random control
+- Numerical benchmarking
+- Database-ranking control
+- Experimental-device comparison
+- Screening reliability
+- Model-free local search
+- Reproducibility
 references:
-  - type: dataset
-    title: "SCAPS-1D and machine-learning datasets for leakage-aware and physics-checked screening of perovskite and antiperovskite solar cells"
-    authors:
-      - given-names: "Changxiang"
-        family-names: "Li"
-      - given-names: "Fake"
-        family-names: "Lu"
-      - given-names: "Junlei"
-        family-names: "Han"
-      - given-names: "Fuyang"
-        family-names: "Huang"
-      - given-names: "Zhongyu"
-        family-names: "Zhang"
-      - given-names: "Tong"
-        family-names: "Liu"
-      - given-names: "Zaixin"
-        family-names: "Xie"
-      - given-names: "Zhuoqi"
-        family-names: "Duan"
-      - given-names: "Yongmao"
-        family-names: "Hu"
-      - given-names: "Bao"
-        family-names: "Zhou"
-    version: "1.5.0"
-    doi: "10.5281/zenodo.25677932"
-    url: "https://doi.org/10.5281/zenodo.25677932"
-    year: 2026
-    scope: "Supporting datasets S1-S10, including the original simulation database, literature numerical-evidence audit, matched physical reconstruction, machine-learning results, candidate screening, numerical back-validation, sensitivity analyses, setting-matched random-control validation, external numerical benchmarking, Table S47 reproduction records, recheck2 analysis files, database Top20 P2-H simulations, bootstrap comparisons, literature-informed experimental-device reconstruction, corrected numerical benchmarking, raw SCAPS-1D outputs, parameter-source documentation, and associated analysis and audit records. Version 1.5.0 extends Dataset S10 with recheck3, scripts and data for Figure 11 and the P2-H comparison in Table S55, Ye 500 nm absorber simulations, the Prabhu benchmark rerun, and corrected parameter-source documentation."
+- type: dataset
+  title: SCAPS-1D and machine-learning datasets for leakage-aware and physics-checked screening of perovskite and antiperovskite solar cells
+  authors:
+  - given-names: Changxiang
+    family-names: Li
+  - given-names: Fake
+    family-names: Lu
+  - given-names: Junlei
+    family-names: Han
+  - given-names: Fuyang
+    family-names: Huang
+  - given-names: Zhongyu
+    family-names: Zhang
+  - given-names: Tong
+    family-names: Liu
+  - given-names: Zaixin
+    family-names: Xie
+  - given-names: Zhuoqi
+    family-names: Duan
+  - given-names: Yongmao
+    family-names: Hu
+  - given-names: Bao
+    family-names: Zhou
+  version: 1.6.0
+  doi: 10.5281/zenodo.25717132
+  url: https://doi.org/10.5281/zenodo.25717132
+  year: 2026
+  scope: 'Datasets S1–S11: original database, parameter evidence, reconstruction, machine learning, screening, numerical verification, sensitivity analyses, benchmarking, recheck3–recheck6, and sampling audit.'
