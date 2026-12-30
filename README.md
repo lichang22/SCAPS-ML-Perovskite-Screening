@@ -2,21 +2,44 @@
 
 Research software for investigating the effects of incomplete recombination physics and high-doping assumptions on simulation-derived labels, machine-learning-assisted screening and optimization of perovskite and antiperovskite solar cells.
 
-**Current code release: [v1.6.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.6.0)** (2026-12-28)  
-**Current data release: [1.6.0, Datasets S1–S11](https://doi.org/10.5281/zenodo.25717132)**  
+**Current code release: [v1.7.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.7.0)** (2026-12-30)  
+**Current data release: [1.7.0, Datasets S1–S11](https://doi.org/10.5281/zenodo.25756474)**  
 Code: MIT; data: CC BY 4.0, subject to applicable third-party rights.
 
-> For the seventh manuscript revision, download the manually uploaded `Revision7_GitHub_v1.6.0.zip` from the release assets. The automatically generated source-code archives reflect the tagged repository commit and are not a substitute for the supplementary code package.
+> For the eighth manuscript revision, download the manually uploaded `Revision8_GitHub_Increment_v1.7.0.zip` from the release assets, together with the earlier release packages and required Zenodo archives. This is an incremental supplement, not a standalone reproduction bundle. Automatically generated source-code archives reflect the tagged repository commit and are not a substitute for the supplementary code packages.
 
 ## Scope and principal findings
 
-The original database comprises 10,011 SCAPS-1D device configurations, 75 absorber materials, and three material families (A3BX3, A3BX and ABX3). The study includes 152 audited material-parameter profiles, 1,442 paired physical reconstructions, grouped machine-learning validation, model interpretation, screening, back-validation and parameter sensitivity. Of the audited profiles, 76 match all five fixed numerical descriptors in the literature; numerical agreement does not prove historical provenance or experimental validity. The final evidence-filtered ablation contains 150,108 PCE out-of-fold prediction records.
+The original database comprises 10,011 SCAPS-1D device configurations, 75 absorber materials, and three material families (A3BX3, A3BX and ABX3). The study includes 152 audited material-parameter profiles, 1,442 paired physical reconstructions, grouped machine-learning validation, model interpretation, screening, back-validation and parameter sensitivity. In the original Dataset S2 audit, 76 of the 152 profiles matched all five fixed numerical descriptors in the literature; numerical agreement does not prove historical provenance or experimental validity. This historical count has not been reassessed after the recheck7 corrections. The final evidence-filtered ablation contains 150,108 PCE out-of-fold prediction records.
 
 The seventh revision examines the consequences of incomplete recombination losses and high absorber doping for the reliability of machine-learning screening. With additional recombination and doping constraints, multi-round ML screening and model-free local search yielded comparable simulated efficiencies. This is a conditional computational finding, not evidence that ML is universally ineffective or that the simulated efficiencies are experimentally attainable.
 
-## Revision 7 (v1.6.0)
+## Revision 8 (v1.7.0)
 
-The new code asset is [`Revision7_GitHub_v1.6.0.zip`](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/download/v1.6.0/Revision7_GitHub_v1.6.0.zip). Dataset S11 is distributed through the corresponding Zenodo record. The relevant revision 6 incremental archive is consolidated into S11 in the current data version; the previous version remains independently accessible.
+The new code asset is [`Revision8_GitHub_Increment_v1.7.0.zip`](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/download/v1.7.0/Revision8_GitHub_Increment_v1.7.0.zip). The corresponding Zenodo archive, `Dataset_S11_Recheck7_Increment_v1.7.0.zip`, extends Dataset S11 rather than introducing Dataset S12.
+
+- Corrected material parameters of RbGeBr3 and Sr3NCl3 according to literature evidence.
+- Incorporated recovered layer definitions and repeated P3 screening.
+- Updated comparisons between multi-round ML screening, model-free local search and database-ranking controls.
+- Added FTO electron-affinity sensitivity assessments.
+- Corrected the historical ETL label In2P3 to In2S3 after inspection of the original SCAPS-1D device definition. The corrected master database retains 10,011 historical configurations, including 12 entries with the corrected label. This naming correction does not alter numerical values or replace historical simulation labels with corrected P3 outputs.
+- Added corrected database records, identifier mappings, verification records and reproducibility documentation.
+
+| Screening strategy | Mean simulated PCE of the best 20 (%) |
+| --- | ---: |
+| Multi-round ML screening (new devices) | 25.20 |
+| Model-free local search (new devices) | 25.19 |
+| Database-ranking control (database configurations) | 24.30 |
+
+The ML versus model-free local-search comparison yielded p = 0.80. This does not establish a statistically significant ML advantage or demonstrate equivalence. All reported performance values are simulation-derived, not experimental measurements.
+
+The corrected P3 results in recheck7 supersede those in recheck6. Earlier records remain available for historical traceability, including unaffected raw simulation curves reused in recheck7. Original executed scripts and simulation records are preserved; optional name-corrected definitions are not inputs to the original executed runs.
+
+The release includes `README_Revision8.md` and `Revision8_audit.json`. Local integrity and naming checks do not constitute independent reproduction of the scientific calculations.
+
+## Revision 7 (v1.6.0) — historical release
+
+The new code asset is [`Revision7_GitHub_v1.6.0.zip`](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/download/v1.6.0/Revision7_GitHub_v1.6.0.zip). Dataset S11 is distributed through the corresponding Zenodo record. The relevant revision 6 incremental archive is consolidated into S11 in data version 1.6.0; the previous version remains independently accessible.
 
 The following paths refer to the extracted supplementary **release asset**, not necessarily to directories in the main branch.
 
@@ -36,7 +59,7 @@ The sampling records document 1,500 target configurations, 1,442 retained pairs 
 
 ## Repository layout and historical materials
 
-Earlier repository directories and files are retained for traceability. Use the supplementary release asset for the seventh revision and the relevant historical directories for earlier analyses.
+Earlier repository directories and files are retained for traceability. Use the version-specific supplementary release assets for revisions 7 and 8 and the relevant historical directories for earlier analyses.
 
 | Path | Purpose |
 | --- | --- |
@@ -73,9 +96,9 @@ Historical intermediate reconstructions (including the 1,176-pair stage) are not
 | S8 | Additional robustness and validation (revisions 2–3) |
 | S9 | Setting-matched random control, numerical benchmark and Table S47 records |
 | S10 | Database Top20, Ye experimental-reference comparison and corrected Hossain benchmark |
-| S11 | recheck3–recheck6, recombination and doping assessments, ML/local-search comparisons and sampling audit |
+| S11 | recheck3–recheck7, recombination and doping assessments, ML/local-search comparisons, sampling audit, material-parameter corrections and screening revalidation |
 
-The current [Zenodo record](https://doi.org/10.5281/zenodo.25717132) contains:
+The current [Zenodo record](https://doi.org/10.5281/zenodo.25756474) contains:
 
 - `Supplementary_Datasets_S1-S7.zip`
 - `Dataset_S8_Additional_Validation_and_Robustness.zip`
@@ -83,6 +106,9 @@ The current [Zenodo record](https://doi.org/10.5281/zenodo.25717132) contains:
 - `Dataset_S9_Revision4_v1.3.0.zip`
 - `Dataset_S10_Revision5_v1.4.0.zip`
 - `Dataset_S11_Revision7_v1.6.0.zip`
+- `Dataset_S11_Recheck7_Increment_v1.7.0.zip`
+- `README_Revision8.md`
+- `Revision8_audit.json`
 - `DATA_DICTIONARY.txt`
 - `Dataset_index.csv`
 - `README_EN.txt`
@@ -119,6 +145,10 @@ The family-coloured S1 figure cannot be recovered without the original row-linke
 ### Seventh-revision analyses
 
 Extract the manual v1.6.0 release asset and Dataset S11. Read the enclosed README, scripts, manifests and audit records. Inspect historical paths and required inputs before execution, particularly for server batch scripts. Verify the downloaded archive using the SHA256 records published with the release. A package integrity check does not by itself demonstrate full workflow reproducibility.
+
+### Eighth-revision analyses
+
+Extract the manual v1.7.0 code asset and the S11 recheck7 incremental archive alongside the required earlier packages. Consult `README_Revision8.md`, `Revision8_audit.json` and the enclosed documentation before execution. Earlier recheck folders, archived simulation curves and the original computational environment remain necessary. Use corrected recheck7 P3 outputs for current reporting and retain historical outputs separately. Check available integrity records before use.
 
 ## Historical revision notes
 
@@ -179,8 +209,8 @@ The prescribed recombination and doping constraints are computational sensitivit
 
 ## Data and code availability
 
-- Data: [Zenodo 1.6.0, DOI 10.5281/zenodo.25717132](https://doi.org/10.5281/zenodo.25717132), Datasets S1–S11.
-- Code: [GitHub Release v1.6.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.6.0), including the manually uploaded seventh-revision ZIP.
+- Data: [Zenodo 1.7.0, DOI 10.5281/zenodo.25756474](https://doi.org/10.5281/zenodo.25756474), Datasets S1–S11.
+- Code: [GitHub Release v1.7.0](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.7.0), including the manually uploaded eighth-revision incremental ZIP. Earlier release assets remain necessary for historical workflows.
 
 ### Previous releases
 
@@ -192,9 +222,10 @@ The prescribed recombination and doping constraints are computational sensitivit
 | 1.3.0 | [Zenodo](https://doi.org/10.5281/zenodo.25628097) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.3.0) |
 | 1.4.0 | [Zenodo](https://doi.org/10.5281/zenodo.25656687) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.4.0) |
 | 1.5.0 | [Zenodo](https://doi.org/10.5281/zenodo.25677932) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.5.0) |
+| 1.6.0 | [Zenodo](https://doi.org/10.5281/zenodo.25717132) | [GitHub](https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.6.0) |
 
 ## License and citation
 
 Original authorized research code is licensed under [MIT](LICENSE); the Zenodo data use CC BY 4.0 subject to third-party rights. External software and literature-derived content retain their applicable licenses. Third-party publication PDFs, SCAPS installers and trained model binaries are not intentionally redistributed. Obtain SCAPS-1D separately from Ghent University.
 
-When using the materials, cite the version-specific Zenodo DOI **10.5281/zenodo.25717132**, the corresponding GitHub release and the manuscript when bibliographic information becomes available. See [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG.md](CHANGELOG.md) for the release summary.
+When using the materials, cite the version-specific Zenodo DOI **10.5281/zenodo.25756474**, the corresponding GitHub release and the manuscript when bibliographic information becomes available. See [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG.md](CHANGELOG.md) for the release summary.
