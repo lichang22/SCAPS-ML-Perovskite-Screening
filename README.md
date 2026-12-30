@@ -229,3 +229,17 @@ The prescribed recombination and doping constraints are computational sensitivit
 Original authorized research code is licensed under [MIT](LICENSE); the Zenodo data use CC BY 4.0 subject to third-party rights. External software and literature-derived content retain their applicable licenses. Third-party publication PDFs, SCAPS installers and trained model binaries are not intentionally redistributed. Obtain SCAPS-1D separately from Ghent University.
 
 When using the materials, cite the version-specific Zenodo DOI **10.5281/zenodo.25756474**, the corresponding GitHub release and the manuscript when bibliographic information becomes available. See [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG.md](CHANGELOG.md) for the release summary.
+
+## Historical file manifest
+
+The root-level `FILE_MANIFEST.tsv` documents the
+initial repository archive and its original file
+checksums. It is retained for historical traceability
+and does not represent a complete inventory or
+checksum verification of the current repository.
+
+Subsequent revisions are documented through their
+versioned release assets, release notes and associated
+verification records. For version 1.7.0, see
+`README_Revision8.md` and `Revision8_audit.json`
+in the corresponding release assets.
