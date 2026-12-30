@@ -95,16 +95,3 @@ relative_path	source	bytes	sha256
 ARCHIVE_CHECKLIST.md	New archive documentation (draft)	2167	da220dbf41df4d5130ef3d5d5591534b08512a7f983ca01019d702cf9c7db22f
 README.md	New archive documentation (draft)	2111	8ffb90b14755c2f670790a77113f84ebcaa37731506e39e499b0f153175475cb
 ## Historical file manifest
-
-The root-level `FILE_MANIFEST.tsv` documents the
-initial repository archive and its original file
-checksums. It is retained for historical traceability
-and does not represent a complete inventory or
-checksum verification of the current repository.
-
-Subsequent revisions are documented through their
-versioned release assets, release notes and associated
-verification records. For version 1.7.0, see
-`README_Revision8.md` and `Revision8_audit.json`
-in the corresponding release assets.
-requirements.txt	New archive documentation (draft)	305	b2d54538c2416f25bb46f8f3d45836be9b0cf4e6125d66995332bac8c9b16b70
