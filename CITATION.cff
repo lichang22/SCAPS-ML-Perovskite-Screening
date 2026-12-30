@@ -1,9 +1,10 @@
+
 cff-version: 1.2.0
 message: Please cite this software, the versioned dataset and the associated manuscript.
 title: 'SCAPS-ML-screening: analysis and plotting code'
 type: software
-version: 1.6.0
-date-released: '2026-12-28'
+version: 1.7.0
+date-released: '2026-12-30'
 license: MIT
 authors:
 - given-names: Changxiang
@@ -27,8 +28,29 @@ authors:
 - given-names: Bao
   family-names: Zhou
 repository-code: https://github.com/lichang22/SCAPS-ML-Perovskite-Screening
-url: https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.6.0
-abstract: Research software for assessing the effects of incomplete recombination physics and high-doping assumptions on simulation-derived labels and machine-learning screening of perovskite and antiperovskite solar cells. Version 1.6.0 adds recheck3–recheck6, database-wide recalculations, multi-round screening, Auger-recombination and doping-constraint assessments, model-free local search, contact-parameter source corrections and reconstruction-sampling audits. Under the additional constraints, the ML and model-free procedures yielded comparable simulated efficiencies. These results are computational rather than experimental validation. The associated datasets S1–S11 are archived on Zenodo.
+url: https://github.com/lichang22/SCAPS-ML-Perovskite-Screening/releases/tag/v1.7.0
+abstract: >-
+  Research software for assessing the effects of incomplete recombination
+  physics and high-doping assumptions on simulation-derived labels and
+  machine-learning screening of perovskite and antiperovskite solar cells.
+  The cumulative releases include leakage-aware validation, physics-checked
+  screening, numerical benchmarking, database-wide recalculations,
+  multi-round screening, Auger-recombination and doping-constraint
+  assessments, model-free local search, contact-parameter source
+  corrections and reconstruction-sampling audits. Version 1.7.0 extends
+  version 1.6.0 with recheck7, literature-based material-parameter
+  corrections for RbGeBr3 and Sr3NCl3, recovered layer definitions,
+  repeated P3 screening, FTO electron-affinity sensitivity assessments,
+  corrected database records and the historical ETL naming correction
+  from In2P3 to In2S3. The corrected P3 results in recheck7 supersede
+  those in recheck6, which are retained for historical traceability.
+  The corrected mean simulated efficiencies of the best 20 new devices
+  are 25.20% for multi-round machine-learning screening and 25.19%
+  for model-free local search (p = 0.80), compared with 24.30% for
+  the best 20 database configurations. These results are computational
+  rather than experimental validation. Version 1.7.0 is an incremental
+  supplement rather than a standalone reproduction bundle. The associated
+  datasets S1–S11 are archived on Zenodo.
 keywords:
 - SCAPS-1D
 - Perovskite solar cells
@@ -48,6 +70,10 @@ keywords:
 - Experimental-device comparison
 - Screening reliability
 - Model-free local search
+- Material parameter correction
+- FTO electron affinity
+- Energy-level alignment
+- Doping constraints
 - Reproducibility
 references:
 - type: dataset
@@ -73,8 +99,15 @@ references:
     family-names: Hu
   - given-names: Bao
     family-names: Zhou
-  version: 1.6.0
-  doi: 10.5281/zenodo.25717132
-  url: https://doi.org/10.5281/zenodo.25717132
+  version: 1.7.0
+  doi: 10.5281/zenodo.25756474
+  url: https://doi.org/10.5281/zenodo.25756474
   year: 2026
-  scope: 'Datasets S1–S11: original database, parameter evidence, reconstruction, machine learning, screening, numerical verification, sensitivity analyses, benchmarking, recheck3–recheck6, and sampling audit.'
+  scope: >-
+    Datasets S1–S11: original database, parameter evidence,
+    physical reconstruction, machine learning, candidate screening,
+    numerical verification, sensitivity analyses, benchmarking,
+    recheck3–recheck7, reconstruction-sampling audits,
+    material-parameter corrections, corrected database records,
+    repeated P3 screening, FTO electron-affinity sensitivity
+    assessments and reproducibility documentation.
